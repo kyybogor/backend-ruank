@@ -1,0 +1,3600 @@
+[
+    {
+        "id": "3101",
+        "province_id": "31",
+        "city": "Kab. Kepulauan Seribu",
+        "province": "DKI Jakarta",
+        "label": "Kab. Kepulauan Seribu, DKI Jakarta"
+    },
+    {
+        "id": "3174",
+        "province_id": "31",
+        "city": "Kota Jakarta Barat",
+        "province": "DKI Jakarta",
+        "label": "Kota Jakarta Barat, DKI Jakarta"
+    },
+    {
+        "id": "3173",
+        "province_id": "31",
+        "city": "Kota Jakarta Pusat",
+        "province": "DKI Jakarta",
+        "label": "Kota Jakarta Pusat, DKI Jakarta"
+    },
+    {
+        "id": "3171",
+        "province_id": "31",
+        "city": "Kota Jakarta Selatan",
+        "province": "DKI Jakarta",
+        "label": "Kota Jakarta Selatan, DKI Jakarta"
+    },
+    {
+        "id": "3172",
+        "province_id": "31",
+        "city": "Kota Jakarta Timur",
+        "province": "DKI Jakarta",
+        "label": "Kota Jakarta Timur, DKI Jakarta"
+    },
+    {
+        "id": "3175",
+        "province_id": "31",
+        "city": "Kota Jakarta Utara",
+        "province": "DKI Jakarta",
+        "label": "Kota Jakarta Utara, DKI Jakarta"
+    },
+    {
+        "id": "3204",
+        "province_id": "32",
+        "city": "Kab. Bandung",
+        "province": "Jawa Barat",
+        "label": "Kab. Bandung, Jawa Barat"
+    },
+    {
+        "id": "3217",
+        "province_id": "32",
+        "city": "Kab. Bandung Barat",
+        "province": "Jawa Barat",
+        "label": "Kab. Bandung Barat, Jawa Barat"
+    },
+    {
+        "id": "3216",
+        "province_id": "32",
+        "city": "Kab. Bekasi",
+        "province": "Jawa Barat",
+        "label": "Kab. Bekasi, Jawa Barat"
+    },
+    {
+        "id": "3201",
+        "province_id": "32",
+        "city": "Kab. Bogor",
+        "province": "Jawa Barat",
+        "label": "Kab. Bogor, Jawa Barat"
+    },
+    {
+        "id": "3207",
+        "province_id": "32",
+        "city": "Kab. Ciamis",
+        "province": "Jawa Barat",
+        "label": "Kab. Ciamis, Jawa Barat"
+    },
+    {
+        "id": "3203",
+        "province_id": "32",
+        "city": "Kab. Cianjur",
+        "province": "Jawa Barat",
+        "label": "Kab. Cianjur, Jawa Barat"
+    },
+    {
+        "id": "3209",
+        "province_id": "32",
+        "city": "Kab. Cirebon",
+        "province": "Jawa Barat",
+        "label": "Kab. Cirebon, Jawa Barat"
+    },
+    {
+        "id": "3205",
+        "province_id": "32",
+        "city": "Kab. Garut",
+        "province": "Jawa Barat",
+        "label": "Kab. Garut, Jawa Barat"
+    },
+    {
+        "id": "3212",
+        "province_id": "32",
+        "city": "Kab. Indramayu",
+        "province": "Jawa Barat",
+        "label": "Kab. Indramayu, Jawa Barat"
+    },
+    {
+        "id": "3215",
+        "province_id": "32",
+        "city": "Kab. Karawang",
+        "province": "Jawa Barat",
+        "label": "Kab. Karawang, Jawa Barat"
+    },
+    {
+        "id": "3208",
+        "province_id": "32",
+        "city": "Kab. Kuningan",
+        "province": "Jawa Barat",
+        "label": "Kab. Kuningan, Jawa Barat"
+    },
+    {
+        "id": "3210",
+        "province_id": "32",
+        "city": "Kab. Majalengka",
+        "province": "Jawa Barat",
+        "label": "Kab. Majalengka, Jawa Barat"
+    },
+    {
+        "id": "3218",
+        "province_id": "32",
+        "city": "Kab. Pangandaran",
+        "province": "Jawa Barat",
+        "label": "Kab. Pangandaran, Jawa Barat"
+    },
+    {
+        "id": "3214",
+        "province_id": "32",
+        "city": "Kab. Purwakarta",
+        "province": "Jawa Barat",
+        "label": "Kab. Purwakarta, Jawa Barat"
+    },
+    {
+        "id": "3213",
+        "province_id": "32",
+        "city": "Kab. Subang",
+        "province": "Jawa Barat",
+        "label": "Kab. Subang, Jawa Barat"
+    },
+    {
+        "id": "3202",
+        "province_id": "32",
+        "city": "Kab. Sukabumi",
+        "province": "Jawa Barat",
+        "label": "Kab. Sukabumi, Jawa Barat"
+    },
+    {
+        "id": "3211",
+        "province_id": "32",
+        "city": "Kab. Sumedang",
+        "province": "Jawa Barat",
+        "label": "Kab. Sumedang, Jawa Barat"
+    },
+    {
+        "id": "3206",
+        "province_id": "32",
+        "city": "Kab. Tasikmalaya",
+        "province": "Jawa Barat",
+        "label": "Kab. Tasikmalaya, Jawa Barat"
+    },
+    {
+        "id": "3273",
+        "province_id": "32",
+        "city": "Kota Bandung",
+        "province": "Jawa Barat",
+        "label": "Kota Bandung, Jawa Barat"
+    },
+    {
+        "id": "3279",
+        "province_id": "32",
+        "city": "Kota Banjar",
+        "province": "Jawa Barat",
+        "label": "Kota Banjar, Jawa Barat"
+    },
+    {
+        "id": "3275",
+        "province_id": "32",
+        "city": "Kota Bekasi",
+        "province": "Jawa Barat",
+        "label": "Kota Bekasi, Jawa Barat"
+    },
+    {
+        "id": "3271",
+        "province_id": "32",
+        "city": "Kota Bogor",
+        "province": "Jawa Barat",
+        "label": "Kota Bogor, Jawa Barat"
+    },
+    {
+        "id": "3277",
+        "province_id": "32",
+        "city": "Kota Cimahi",
+        "province": "Jawa Barat",
+        "label": "Kota Cimahi, Jawa Barat"
+    },
+    {
+        "id": "3274",
+        "province_id": "32",
+        "city": "Kota Cirebon",
+        "province": "Jawa Barat",
+        "label": "Kota Cirebon, Jawa Barat"
+    },
+    {
+        "id": "3276",
+        "province_id": "32",
+        "city": "Kota Depok",
+        "province": "Jawa Barat",
+        "label": "Kota Depok, Jawa Barat"
+    },
+    {
+        "id": "3272",
+        "province_id": "32",
+        "city": "Kota Sukabumi",
+        "province": "Jawa Barat",
+        "label": "Kota Sukabumi, Jawa Barat"
+    },
+    {
+        "id": "3278",
+        "province_id": "32",
+        "city": "Kota Tasikmalaya",
+        "province": "Jawa Barat",
+        "label": "Kota Tasikmalaya, Jawa Barat"
+    },
+    {
+        "id": "3602",
+        "province_id": "36",
+        "city": "Kab. Lebak",
+        "province": "Banten",
+        "label": "Kab. Lebak, Banten"
+    },
+    {
+        "id": "3601",
+        "province_id": "36",
+        "city": "Kab. Pandeglang",
+        "province": "Banten",
+        "label": "Kab. Pandeglang, Banten"
+    },
+    {
+        "id": "3604",
+        "province_id": "36",
+        "city": "Kab. Serang",
+        "province": "Banten",
+        "label": "Kab. Serang, Banten"
+    },
+    {
+        "id": "3603",
+        "province_id": "36",
+        "city": "Kab. Tangerang",
+        "province": "Banten",
+        "label": "Kab. Tangerang, Banten"
+    },
+    {
+        "id": "3672",
+        "province_id": "36",
+        "city": "Kota Cilegon",
+        "province": "Banten",
+        "label": "Kota Cilegon, Banten"
+    },
+    {
+        "id": "3673",
+        "province_id": "36",
+        "city": "Kota Serang",
+        "province": "Banten",
+        "label": "Kota Serang, Banten"
+    },
+    {
+        "id": "3671",
+        "province_id": "36",
+        "city": "Kota Tangerang",
+        "province": "Banten",
+        "label": "Kota Tangerang, Banten"
+    },
+    {
+        "id": "3674",
+        "province_id": "36",
+        "city": "Kota Tangerang Selatan",
+        "province": "Banten",
+        "label": "Kota Tangerang Selatan, Banten"
+    },
+    {
+        "id": "3304",
+        "province_id": "33",
+        "city": "Kab. Banjarnegara",
+        "province": "Jawa Tengah",
+        "label": "Kab. Banjarnegara, Jawa Tengah"
+    },
+    {
+        "id": "3302",
+        "province_id": "33",
+        "city": "Kab. Banyumas",
+        "province": "Jawa Tengah",
+        "label": "Kab. Banyumas, Jawa Tengah"
+    },
+    {
+        "id": "3325",
+        "province_id": "33",
+        "city": "Kab. Batang",
+        "province": "Jawa Tengah",
+        "label": "Kab. Batang, Jawa Tengah"
+    },
+    {
+        "id": "3316",
+        "province_id": "33",
+        "city": "Kab. Blora",
+        "province": "Jawa Tengah",
+        "label": "Kab. Blora, Jawa Tengah"
+    },
+    {
+        "id": "3309",
+        "province_id": "33",
+        "city": "Kab. Boyolali",
+        "province": "Jawa Tengah",
+        "label": "Kab. Boyolali, Jawa Tengah"
+    },
+    {
+        "id": "3329",
+        "province_id": "33",
+        "city": "Kab. Brebes",
+        "province": "Jawa Tengah",
+        "label": "Kab. Brebes, Jawa Tengah"
+    },
+    {
+        "id": "3301",
+        "province_id": "33",
+        "city": "Kab. Cilacap",
+        "province": "Jawa Tengah",
+        "label": "Kab. Cilacap, Jawa Tengah"
+    },
+    {
+        "id": "3321",
+        "province_id": "33",
+        "city": "Kab. Demak",
+        "province": "Jawa Tengah",
+        "label": "Kab. Demak, Jawa Tengah"
+    },
+    {
+        "id": "3315",
+        "province_id": "33",
+        "city": "Kab. Grobogan",
+        "province": "Jawa Tengah",
+        "label": "Kab. Grobogan, Jawa Tengah"
+    },
+    {
+        "id": "3320",
+        "province_id": "33",
+        "city": "Kab. Jepara",
+        "province": "Jawa Tengah",
+        "label": "Kab. Jepara, Jawa Tengah"
+    },
+    {
+        "id": "3313",
+        "province_id": "33",
+        "city": "Kab. Karanganyar",
+        "province": "Jawa Tengah",
+        "label": "Kab. Karanganyar, Jawa Tengah"
+    },
+    {
+        "id": "3305",
+        "province_id": "33",
+        "city": "Kab. Kebumen",
+        "province": "Jawa Tengah",
+        "label": "Kab. Kebumen, Jawa Tengah"
+    },
+    {
+        "id": "3324",
+        "province_id": "33",
+        "city": "Kab. Kendal",
+        "province": "Jawa Tengah",
+        "label": "Kab. Kendal, Jawa Tengah"
+    },
+    {
+        "id": "3310",
+        "province_id": "33",
+        "city": "Kab. Klaten",
+        "province": "Jawa Tengah",
+        "label": "Kab. Klaten, Jawa Tengah"
+    },
+    {
+        "id": "3319",
+        "province_id": "33",
+        "city": "Kab. Kudus",
+        "province": "Jawa Tengah",
+        "label": "Kab. Kudus, Jawa Tengah"
+    },
+    {
+        "id": "3308",
+        "province_id": "33",
+        "city": "Kab. Magelang",
+        "province": "Jawa Tengah",
+        "label": "Kab. Magelang, Jawa Tengah"
+    },
+    {
+        "id": "3318",
+        "province_id": "33",
+        "city": "Kab. Pati",
+        "province": "Jawa Tengah",
+        "label": "Kab. Pati, Jawa Tengah"
+    },
+    {
+        "id": "3326",
+        "province_id": "33",
+        "city": "Kab. Pekalongan",
+        "province": "Jawa Tengah",
+        "label": "Kab. Pekalongan, Jawa Tengah"
+    },
+    {
+        "id": "3327",
+        "province_id": "33",
+        "city": "Kab. Pemalang",
+        "province": "Jawa Tengah",
+        "label": "Kab. Pemalang, Jawa Tengah"
+    },
+    {
+        "id": "3303",
+        "province_id": "33",
+        "city": "Kab. Purbalingga",
+        "province": "Jawa Tengah",
+        "label": "Kab. Purbalingga, Jawa Tengah"
+    },
+    {
+        "id": "3306",
+        "province_id": "33",
+        "city": "Kab. Purworejo",
+        "province": "Jawa Tengah",
+        "label": "Kab. Purworejo, Jawa Tengah"
+    },
+    {
+        "id": "3317",
+        "province_id": "33",
+        "city": "Kab. Rembang",
+        "province": "Jawa Tengah",
+        "label": "Kab. Rembang, Jawa Tengah"
+    },
+    {
+        "id": "3322",
+        "province_id": "33",
+        "city": "Kab. Semarang",
+        "province": "Jawa Tengah",
+        "label": "Kab. Semarang, Jawa Tengah"
+    },
+    {
+        "id": "3314",
+        "province_id": "33",
+        "city": "Kab. Sragen",
+        "province": "Jawa Tengah",
+        "label": "Kab. Sragen, Jawa Tengah"
+    },
+    {
+        "id": "3311",
+        "province_id": "33",
+        "city": "Kab. Sukoharjo",
+        "province": "Jawa Tengah",
+        "label": "Kab. Sukoharjo, Jawa Tengah"
+    },
+    {
+        "id": "3328",
+        "province_id": "33",
+        "city": "Kab. Tegal",
+        "province": "Jawa Tengah",
+        "label": "Kab. Tegal, Jawa Tengah"
+    },
+    {
+        "id": "3323",
+        "province_id": "33",
+        "city": "Kab. Temanggung",
+        "province": "Jawa Tengah",
+        "label": "Kab. Temanggung, Jawa Tengah"
+    },
+    {
+        "id": "3312",
+        "province_id": "33",
+        "city": "Kab. Wonogiri",
+        "province": "Jawa Tengah",
+        "label": "Kab. Wonogiri, Jawa Tengah"
+    },
+    {
+        "id": "3307",
+        "province_id": "33",
+        "city": "Kab. Wonosobo",
+        "province": "Jawa Tengah",
+        "label": "Kab. Wonosobo, Jawa Tengah"
+    },
+    {
+        "id": "3371",
+        "province_id": "33",
+        "city": "Kota Magelang",
+        "province": "Jawa Tengah",
+        "label": "Kota Magelang, Jawa Tengah"
+    },
+    {
+        "id": "3375",
+        "province_id": "33",
+        "city": "Kota Pekalongan",
+        "province": "Jawa Tengah",
+        "label": "Kota Pekalongan, Jawa Tengah"
+    },
+    {
+        "id": "3373",
+        "province_id": "33",
+        "city": "Kota Salatiga",
+        "province": "Jawa Tengah",
+        "label": "Kota Salatiga, Jawa Tengah"
+    },
+    {
+        "id": "3374",
+        "province_id": "33",
+        "city": "Kota Semarang",
+        "province": "Jawa Tengah",
+        "label": "Kota Semarang, Jawa Tengah"
+    },
+    {
+        "id": "3372",
+        "province_id": "33",
+        "city": "Kota Surakarta",
+        "province": "Jawa Tengah",
+        "label": "Kota Surakarta, Jawa Tengah"
+    },
+    {
+        "id": "3376",
+        "province_id": "33",
+        "city": "Kota Tegal",
+        "province": "Jawa Tengah",
+        "label": "Kota Tegal, Jawa Tengah"
+    },
+    {
+        "id": "3402",
+        "province_id": "34",
+        "city": "Kab. Bantul",
+        "province": "DI Yogyakarta",
+        "label": "Kab. Bantul, DI Yogyakarta"
+    },
+    {
+        "id": "3403",
+        "province_id": "34",
+        "city": "Kab. Gunung Kidul",
+        "province": "DI Yogyakarta",
+        "label": "Kab. Gunung Kidul, DI Yogyakarta"
+    },
+    {
+        "id": "3401",
+        "province_id": "34",
+        "city": "Kab. Kulon Progo",
+        "province": "DI Yogyakarta",
+        "label": "Kab. Kulon Progo, DI Yogyakarta"
+    },
+    {
+        "id": "3404",
+        "province_id": "34",
+        "city": "Kab. Sleman",
+        "province": "DI Yogyakarta",
+        "label": "Kab. Sleman, DI Yogyakarta"
+    },
+    {
+        "id": "3471",
+        "province_id": "34",
+        "city": "Kota Yogyakarta",
+        "province": "DI Yogyakarta",
+        "label": "Kota Yogyakarta, DI Yogyakarta"
+    },
+    {
+        "id": "3526",
+        "province_id": "35",
+        "city": "Kab. Bangkalan",
+        "province": "Jawa Timur",
+        "label": "Kab. Bangkalan, Jawa Timur"
+    },
+    {
+        "id": "3510",
+        "province_id": "35",
+        "city": "Kab. Banyuwangi",
+        "province": "Jawa Timur",
+        "label": "Kab. Banyuwangi, Jawa Timur"
+    },
+    {
+        "id": "3505",
+        "province_id": "35",
+        "city": "Kab. Blitar",
+        "province": "Jawa Timur",
+        "label": "Kab. Blitar, Jawa Timur"
+    },
+    {
+        "id": "3522",
+        "province_id": "35",
+        "city": "Kab. Bojonegoro",
+        "province": "Jawa Timur",
+        "label": "Kab. Bojonegoro, Jawa Timur"
+    },
+    {
+        "id": "3511",
+        "province_id": "35",
+        "city": "Kab. Bondowoso",
+        "province": "Jawa Timur",
+        "label": "Kab. Bondowoso, Jawa Timur"
+    },
+    {
+        "id": "3525",
+        "province_id": "35",
+        "city": "Kab. Gresik",
+        "province": "Jawa Timur",
+        "label": "Kab. Gresik, Jawa Timur"
+    },
+    {
+        "id": "3509",
+        "province_id": "35",
+        "city": "Kab. Jember",
+        "province": "Jawa Timur",
+        "label": "Kab. Jember, Jawa Timur"
+    },
+    {
+        "id": "3517",
+        "province_id": "35",
+        "city": "Kab. Jombang",
+        "province": "Jawa Timur",
+        "label": "Kab. Jombang, Jawa Timur"
+    },
+    {
+        "id": "3506",
+        "province_id": "35",
+        "city": "Kab. Kediri",
+        "province": "Jawa Timur",
+        "label": "Kab. Kediri, Jawa Timur"
+    },
+    {
+        "id": "3524",
+        "province_id": "35",
+        "city": "Kab. Lamongan",
+        "province": "Jawa Timur",
+        "label": "Kab. Lamongan, Jawa Timur"
+    },
+    {
+        "id": "3508",
+        "province_id": "35",
+        "city": "Kab. Lumajang",
+        "province": "Jawa Timur",
+        "label": "Kab. Lumajang, Jawa Timur"
+    },
+    {
+        "id": "3519",
+        "province_id": "35",
+        "city": "Kab. Madiun",
+        "province": "Jawa Timur",
+        "label": "Kab. Madiun, Jawa Timur"
+    },
+    {
+        "id": "3520",
+        "province_id": "35",
+        "city": "Kab. Magetan",
+        "province": "Jawa Timur",
+        "label": "Kab. Magetan, Jawa Timur"
+    },
+    {
+        "id": "3507",
+        "province_id": "35",
+        "city": "Kab. Malang",
+        "province": "Jawa Timur",
+        "label": "Kab. Malang, Jawa Timur"
+    },
+    {
+        "id": "3516",
+        "province_id": "35",
+        "city": "Kab. Mojokerto",
+        "province": "Jawa Timur",
+        "label": "Kab. Mojokerto, Jawa Timur"
+    },
+    {
+        "id": "3518",
+        "province_id": "35",
+        "city": "Kab. Nganjuk",
+        "province": "Jawa Timur",
+        "label": "Kab. Nganjuk, Jawa Timur"
+    },
+    {
+        "id": "3521",
+        "province_id": "35",
+        "city": "Kab. Ngawi",
+        "province": "Jawa Timur",
+        "label": "Kab. Ngawi, Jawa Timur"
+    },
+    {
+        "id": "3501",
+        "province_id": "35",
+        "city": "Kab. Pacitan",
+        "province": "Jawa Timur",
+        "label": "Kab. Pacitan, Jawa Timur"
+    },
+    {
+        "id": "3528",
+        "province_id": "35",
+        "city": "Kab. Pamekasan",
+        "province": "Jawa Timur",
+        "label": "Kab. Pamekasan, Jawa Timur"
+    },
+    {
+        "id": "3514",
+        "province_id": "35",
+        "city": "Kab. Pasuruan",
+        "province": "Jawa Timur",
+        "label": "Kab. Pasuruan, Jawa Timur"
+    },
+    {
+        "id": "3502",
+        "province_id": "35",
+        "city": "Kab. Ponorogo",
+        "province": "Jawa Timur",
+        "label": "Kab. Ponorogo, Jawa Timur"
+    },
+    {
+        "id": "3513",
+        "province_id": "35",
+        "city": "Kab. Probolinggo",
+        "province": "Jawa Timur",
+        "label": "Kab. Probolinggo, Jawa Timur"
+    },
+    {
+        "id": "3527",
+        "province_id": "35",
+        "city": "Kab. Sampang",
+        "province": "Jawa Timur",
+        "label": "Kab. Sampang, Jawa Timur"
+    },
+    {
+        "id": "3515",
+        "province_id": "35",
+        "city": "Kab. Sidoarjo",
+        "province": "Jawa Timur",
+        "label": "Kab. Sidoarjo, Jawa Timur"
+    },
+    {
+        "id": "3512",
+        "province_id": "35",
+        "city": "Kab. Situbondo",
+        "province": "Jawa Timur",
+        "label": "Kab. Situbondo, Jawa Timur"
+    },
+    {
+        "id": "3529",
+        "province_id": "35",
+        "city": "Kab. Sumenep",
+        "province": "Jawa Timur",
+        "label": "Kab. Sumenep, Jawa Timur"
+    },
+    {
+        "id": "3503",
+        "province_id": "35",
+        "city": "Kab. Trenggalek",
+        "province": "Jawa Timur",
+        "label": "Kab. Trenggalek, Jawa Timur"
+    },
+    {
+        "id": "3523",
+        "province_id": "35",
+        "city": "Kab. Tuban",
+        "province": "Jawa Timur",
+        "label": "Kab. Tuban, Jawa Timur"
+    },
+    {
+        "id": "3504",
+        "province_id": "35",
+        "city": "Kab. Tulungagung",
+        "province": "Jawa Timur",
+        "label": "Kab. Tulungagung, Jawa Timur"
+    },
+    {
+        "id": "3579",
+        "province_id": "35",
+        "city": "Kota Batu",
+        "province": "Jawa Timur",
+        "label": "Kota Batu, Jawa Timur"
+    },
+    {
+        "id": "3572",
+        "province_id": "35",
+        "city": "Kota Blitar",
+        "province": "Jawa Timur",
+        "label": "Kota Blitar, Jawa Timur"
+    },
+    {
+        "id": "3571",
+        "province_id": "35",
+        "city": "Kota Kediri",
+        "province": "Jawa Timur",
+        "label": "Kota Kediri, Jawa Timur"
+    },
+    {
+        "id": "3577",
+        "province_id": "35",
+        "city": "Kota Madiun",
+        "province": "Jawa Timur",
+        "label": "Kota Madiun, Jawa Timur"
+    },
+    {
+        "id": "3573",
+        "province_id": "35",
+        "city": "Kota Malang",
+        "province": "Jawa Timur",
+        "label": "Kota Malang, Jawa Timur"
+    },
+    {
+        "id": "3576",
+        "province_id": "35",
+        "city": "Kota Mojokerto",
+        "province": "Jawa Timur",
+        "label": "Kota Mojokerto, Jawa Timur"
+    },
+    {
+        "id": "3575",
+        "province_id": "35",
+        "city": "Kota Pasuruan",
+        "province": "Jawa Timur",
+        "label": "Kota Pasuruan, Jawa Timur"
+    },
+    {
+        "id": "3574",
+        "province_id": "35",
+        "city": "Kota Probolinggo",
+        "province": "Jawa Timur",
+        "label": "Kota Probolinggo, Jawa Timur"
+    },
+    {
+        "id": "3578",
+        "province_id": "35",
+        "city": "Kota Surabaya",
+        "province": "Jawa Timur",
+        "label": "Kota Surabaya, Jawa Timur"
+    },
+    {
+        "id": "5103",
+        "province_id": "51",
+        "city": "Kab. Badung",
+        "province": "Bali",
+        "label": "Kab. Badung, Bali"
+    },
+    {
+        "id": "5106",
+        "province_id": "51",
+        "city": "Kab. Bangli",
+        "province": "Bali",
+        "label": "Kab. Bangli, Bali"
+    },
+    {
+        "id": "5108",
+        "province_id": "51",
+        "city": "Kab. Buleleng",
+        "province": "Bali",
+        "label": "Kab. Buleleng, Bali"
+    },
+    {
+        "id": "5104",
+        "province_id": "51",
+        "city": "Kab. Gianyar",
+        "province": "Bali",
+        "label": "Kab. Gianyar, Bali"
+    },
+    {
+        "id": "5101",
+        "province_id": "51",
+        "city": "Kab. Jembrana",
+        "province": "Bali",
+        "label": "Kab. Jembrana, Bali"
+    },
+    {
+        "id": "5107",
+        "province_id": "51",
+        "city": "Kab. Karang Asem",
+        "province": "Bali",
+        "label": "Kab. Karang Asem, Bali"
+    },
+    {
+        "id": "5105",
+        "province_id": "51",
+        "city": "Kab. Klungkung",
+        "province": "Bali",
+        "label": "Kab. Klungkung, Bali"
+    },
+    {
+        "id": "5102",
+        "province_id": "51",
+        "city": "Kab. Tabanan",
+        "province": "Bali",
+        "label": "Kab. Tabanan, Bali"
+    },
+    {
+        "id": "5171",
+        "province_id": "51",
+        "city": "Kota Denpasar",
+        "province": "Bali",
+        "label": "Kota Denpasar, Bali"
+    },
+    {
+        "id": "1107",
+        "province_id": "11",
+        "city": "Kab. Aceh Barat",
+        "province": "Aceh",
+        "label": "Kab. Aceh Barat, Aceh"
+    },
+    {
+        "id": "1112",
+        "province_id": "11",
+        "city": "Kab. Aceh Barat Daya",
+        "province": "Aceh",
+        "label": "Kab. Aceh Barat Daya, Aceh"
+    },
+    {
+        "id": "1108",
+        "province_id": "11",
+        "city": "Kab. Aceh Besar",
+        "province": "Aceh",
+        "label": "Kab. Aceh Besar, Aceh"
+    },
+    {
+        "id": "1116",
+        "province_id": "11",
+        "city": "Kab. Aceh Jaya",
+        "province": "Aceh",
+        "label": "Kab. Aceh Jaya, Aceh"
+    },
+    {
+        "id": "1103",
+        "province_id": "11",
+        "city": "Kab. Aceh Selatan",
+        "province": "Aceh",
+        "label": "Kab. Aceh Selatan, Aceh"
+    },
+    {
+        "id": "1102",
+        "province_id": "11",
+        "city": "Kab. Aceh Singkil",
+        "province": "Aceh",
+        "label": "Kab. Aceh Singkil, Aceh"
+    },
+    {
+        "id": "1114",
+        "province_id": "11",
+        "city": "Kab. Aceh Tamiang",
+        "province": "Aceh",
+        "label": "Kab. Aceh Tamiang, Aceh"
+    },
+    {
+        "id": "1106",
+        "province_id": "11",
+        "city": "Kab. Aceh Tengah",
+        "province": "Aceh",
+        "label": "Kab. Aceh Tengah, Aceh"
+    },
+    {
+        "id": "1104",
+        "province_id": "11",
+        "city": "Kab. Aceh Tenggara",
+        "province": "Aceh",
+        "label": "Kab. Aceh Tenggara, Aceh"
+    },
+    {
+        "id": "1105",
+        "province_id": "11",
+        "city": "Kab. Aceh Timur",
+        "province": "Aceh",
+        "label": "Kab. Aceh Timur, Aceh"
+    },
+    {
+        "id": "1111",
+        "province_id": "11",
+        "city": "Kab. Aceh Utara",
+        "province": "Aceh",
+        "label": "Kab. Aceh Utara, Aceh"
+    },
+    {
+        "id": "1117",
+        "province_id": "11",
+        "city": "Kab. Bener Meriah",
+        "province": "Aceh",
+        "label": "Kab. Bener Meriah, Aceh"
+    },
+    {
+        "id": "1110",
+        "province_id": "11",
+        "city": "Kab. Bireuen",
+        "province": "Aceh",
+        "label": "Kab. Bireuen, Aceh"
+    },
+    {
+        "id": "1113",
+        "province_id": "11",
+        "city": "Kab. Gayo Lues",
+        "province": "Aceh",
+        "label": "Kab. Gayo Lues, Aceh"
+    },
+    {
+        "id": "1115",
+        "province_id": "11",
+        "city": "Kab. Nagan Raya",
+        "province": "Aceh",
+        "label": "Kab. Nagan Raya, Aceh"
+    },
+    {
+        "id": "1109",
+        "province_id": "11",
+        "city": "Kab. Pidie",
+        "province": "Aceh",
+        "label": "Kab. Pidie, Aceh"
+    },
+    {
+        "id": "1118",
+        "province_id": "11",
+        "city": "Kab. Pidie Jaya",
+        "province": "Aceh",
+        "label": "Kab. Pidie Jaya, Aceh"
+    },
+    {
+        "id": "1101",
+        "province_id": "11",
+        "city": "Kab. Simeulue",
+        "province": "Aceh",
+        "label": "Kab. Simeulue, Aceh"
+    },
+    {
+        "id": "1171",
+        "province_id": "11",
+        "city": "Kota Banda Aceh",
+        "province": "Aceh",
+        "label": "Kota Banda Aceh, Aceh"
+    },
+    {
+        "id": "1173",
+        "province_id": "11",
+        "city": "Kota Langsa",
+        "province": "Aceh",
+        "label": "Kota Langsa, Aceh"
+    },
+    {
+        "id": "1174",
+        "province_id": "11",
+        "city": "Kota Lhokseumawe",
+        "province": "Aceh",
+        "label": "Kota Lhokseumawe, Aceh"
+    },
+    {
+        "id": "1172",
+        "province_id": "11",
+        "city": "Kota Sabang",
+        "province": "Aceh",
+        "label": "Kota Sabang, Aceh"
+    },
+    {
+        "id": "1175",
+        "province_id": "11",
+        "city": "Kota Subulussalam",
+        "province": "Aceh",
+        "label": "Kota Subulussalam, Aceh"
+    },
+    {
+        "id": "1701",
+        "province_id": "17",
+        "city": "Kab. Bengkulu Selatan",
+        "province": "Bengkulu",
+        "label": "Kab. Bengkulu Selatan, Bengkulu"
+    },
+    {
+        "id": "1709",
+        "province_id": "17",
+        "city": "Kab. Bengkulu Tengah",
+        "province": "Bengkulu",
+        "label": "Kab. Bengkulu Tengah, Bengkulu"
+    },
+    {
+        "id": "1703",
+        "province_id": "17",
+        "city": "Kab. Bengkulu Utara",
+        "province": "Bengkulu",
+        "label": "Kab. Bengkulu Utara, Bengkulu"
+    },
+    {
+        "id": "1704",
+        "province_id": "17",
+        "city": "Kab. Kaur",
+        "province": "Bengkulu",
+        "label": "Kab. Kaur, Bengkulu"
+    },
+    {
+        "id": "1708",
+        "province_id": "17",
+        "city": "Kab. Kepahiang",
+        "province": "Bengkulu",
+        "label": "Kab. Kepahiang, Bengkulu"
+    },
+    {
+        "id": "1707",
+        "province_id": "17",
+        "city": "Kab. Lebong",
+        "province": "Bengkulu",
+        "label": "Kab. Lebong, Bengkulu"
+    },
+    {
+        "id": "1706",
+        "province_id": "17",
+        "city": "Kab. Mukomuko",
+        "province": "Bengkulu",
+        "label": "Kab. Mukomuko, Bengkulu"
+    },
+    {
+        "id": "1702",
+        "province_id": "17",
+        "city": "Kab. Rejang Lebong",
+        "province": "Bengkulu",
+        "label": "Kab. Rejang Lebong, Bengkulu"
+    },
+    {
+        "id": "1705",
+        "province_id": "17",
+        "city": "Kab. Seluma",
+        "province": "Bengkulu",
+        "label": "Kab. Seluma, Bengkulu"
+    },
+    {
+        "id": "1771",
+        "province_id": "17",
+        "city": "Kota Bengkulu",
+        "province": "Bengkulu",
+        "label": "Kota Bengkulu, Bengkulu"
+    },
+    {
+        "id": "7501",
+        "province_id": "75",
+        "city": "Kab. Boalemo",
+        "province": "Gorontalo",
+        "label": "Kab. Boalemo, Gorontalo"
+    },
+    {
+        "id": "7504",
+        "province_id": "75",
+        "city": "Kab. Bone Bolango",
+        "province": "Gorontalo",
+        "label": "Kab. Bone Bolango, Gorontalo"
+    },
+    {
+        "id": "7502",
+        "province_id": "75",
+        "city": "Kab. Gorontalo",
+        "province": "Gorontalo",
+        "label": "Kab. Gorontalo, Gorontalo"
+    },
+    {
+        "id": "7505",
+        "province_id": "75",
+        "city": "Kab. Gorontalo Utara",
+        "province": "Gorontalo",
+        "label": "Kab. Gorontalo Utara, Gorontalo"
+    },
+    {
+        "id": "7503",
+        "province_id": "75",
+        "city": "Kab. Pohuwato",
+        "province": "Gorontalo",
+        "label": "Kab. Pohuwato, Gorontalo"
+    },
+    {
+        "id": "7571",
+        "province_id": "75",
+        "city": "Kota Gorontalo",
+        "province": "Gorontalo",
+        "label": "Kota Gorontalo, Gorontalo"
+    },
+    {
+        "id": "1504",
+        "province_id": "15",
+        "city": "Kab. Batang Hari",
+        "province": "Jambi",
+        "label": "Kab. Batang Hari, Jambi"
+    },
+    {
+        "id": "1509",
+        "province_id": "15",
+        "city": "Kab. Bungo",
+        "province": "Jambi",
+        "label": "Kab. Bungo, Jambi"
+    },
+    {
+        "id": "1501",
+        "province_id": "15",
+        "city": "Kab. Kerinci",
+        "province": "Jambi",
+        "label": "Kab. Kerinci, Jambi"
+    },
+    {
+        "id": "1502",
+        "province_id": "15",
+        "city": "Kab. Merangin",
+        "province": "Jambi",
+        "label": "Kab. Merangin, Jambi"
+    },
+    {
+        "id": "1505",
+        "province_id": "15",
+        "city": "Kab. Muaro Jambi",
+        "province": "Jambi",
+        "label": "Kab. Muaro Jambi, Jambi"
+    },
+    {
+        "id": "1503",
+        "province_id": "15",
+        "city": "Kab. Sarolangun",
+        "province": "Jambi",
+        "label": "Kab. Sarolangun, Jambi"
+    },
+    {
+        "id": "1507",
+        "province_id": "15",
+        "city": "Kab. Tanjung Jabung Barat",
+        "province": "Jambi",
+        "label": "Kab. Tanjung Jabung Barat, Jambi"
+    },
+    {
+        "id": "1506",
+        "province_id": "15",
+        "city": "Kab. Tanjung Jabung Timur",
+        "province": "Jambi",
+        "label": "Kab. Tanjung Jabung Timur, Jambi"
+    },
+    {
+        "id": "1508",
+        "province_id": "15",
+        "city": "Kab. Tebo",
+        "province": "Jambi",
+        "label": "Kab. Tebo, Jambi"
+    },
+    {
+        "id": "1571",
+        "province_id": "15",
+        "city": "Kota Jambi",
+        "province": "Jambi",
+        "label": "Kota Jambi, Jambi"
+    },
+    {
+        "id": "1572",
+        "province_id": "15",
+        "city": "Kota Sungai Penuh",
+        "province": "Jambi",
+        "label": "Kota Sungai Penuh, Jambi"
+    },
+    {
+        "id": "6102",
+        "province_id": "61",
+        "city": "Kab. Bengkayang",
+        "province": "Kalimantan Barat",
+        "label": "Kab. Bengkayang, Kalimantan Barat"
+    },
+    {
+        "id": "6108",
+        "province_id": "61",
+        "city": "Kab. Kapuas Hulu",
+        "province": "Kalimantan Barat",
+        "label": "Kab. Kapuas Hulu, Kalimantan Barat"
+    },
+    {
+        "id": "6111",
+        "province_id": "61",
+        "city": "Kab. Kayong Utara",
+        "province": "Kalimantan Barat",
+        "label": "Kab. Kayong Utara, Kalimantan Barat"
+    },
+    {
+        "id": "6106",
+        "province_id": "61",
+        "city": "Kab. Ketapang",
+        "province": "Kalimantan Barat",
+        "label": "Kab. Ketapang, Kalimantan Barat"
+    },
+    {
+        "id": "6112",
+        "province_id": "61",
+        "city": "Kab. Kubu Raya",
+        "province": "Kalimantan Barat",
+        "label": "Kab. Kubu Raya, Kalimantan Barat"
+    },
+    {
+        "id": "6103",
+        "province_id": "61",
+        "city": "Kab. Landak",
+        "province": "Kalimantan Barat",
+        "label": "Kab. Landak, Kalimantan Barat"
+    },
+    {
+        "id": "6110",
+        "province_id": "61",
+        "city": "Kab. Melawi",
+        "province": "Kalimantan Barat",
+        "label": "Kab. Melawi, Kalimantan Barat"
+    },
+    {
+        "id": "6104",
+        "province_id": "61",
+        "city": "Kab. Mempawah",
+        "province": "Kalimantan Barat",
+        "label": "Kab. Mempawah, Kalimantan Barat"
+    },
+    {
+        "id": "6101",
+        "province_id": "61",
+        "city": "Kab. Sambas",
+        "province": "Kalimantan Barat",
+        "label": "Kab. Sambas, Kalimantan Barat"
+    },
+    {
+        "id": "6105",
+        "province_id": "61",
+        "city": "Kab. Sanggau",
+        "province": "Kalimantan Barat",
+        "label": "Kab. Sanggau, Kalimantan Barat"
+    },
+    {
+        "id": "6109",
+        "province_id": "61",
+        "city": "Kab. Sekadau",
+        "province": "Kalimantan Barat",
+        "label": "Kab. Sekadau, Kalimantan Barat"
+    },
+    {
+        "id": "6107",
+        "province_id": "61",
+        "city": "Kab. Sintang",
+        "province": "Kalimantan Barat",
+        "label": "Kab. Sintang, Kalimantan Barat"
+    },
+    {
+        "id": "6171",
+        "province_id": "61",
+        "city": "Kota Pontianak",
+        "province": "Kalimantan Barat",
+        "label": "Kota Pontianak, Kalimantan Barat"
+    },
+    {
+        "id": "6172",
+        "province_id": "61",
+        "city": "Kota Singkawang",
+        "province": "Kalimantan Barat",
+        "label": "Kota Singkawang, Kalimantan Barat"
+    },
+    {
+        "id": "6311",
+        "province_id": "63",
+        "city": "Kab. Balangan",
+        "province": "Kalimantan Selatan",
+        "label": "Kab. Balangan, Kalimantan Selatan"
+    },
+    {
+        "id": "6303",
+        "province_id": "63",
+        "city": "Kab. Banjar",
+        "province": "Kalimantan Selatan",
+        "label": "Kab. Banjar, Kalimantan Selatan"
+    },
+    {
+        "id": "6304",
+        "province_id": "63",
+        "city": "Kab. Barito Kuala",
+        "province": "Kalimantan Selatan",
+        "label": "Kab. Barito Kuala, Kalimantan Selatan"
+    },
+    {
+        "id": "6306",
+        "province_id": "63",
+        "city": "Kab. Hulu Sungai Selatan",
+        "province": "Kalimantan Selatan",
+        "label": "Kab. Hulu Sungai Selatan, Kalimantan Selatan"
+    },
+    {
+        "id": "6307",
+        "province_id": "63",
+        "city": "Kab. Hulu Sungai Tengah",
+        "province": "Kalimantan Selatan",
+        "label": "Kab. Hulu Sungai Tengah, Kalimantan Selatan"
+    },
+    {
+        "id": "6308",
+        "province_id": "63",
+        "city": "Kab. Hulu Sungai Utara",
+        "province": "Kalimantan Selatan",
+        "label": "Kab. Hulu Sungai Utara, Kalimantan Selatan"
+    },
+    {
+        "id": "6302",
+        "province_id": "63",
+        "city": "Kab. Kota Baru",
+        "province": "Kalimantan Selatan",
+        "label": "Kab. Kota Baru, Kalimantan Selatan"
+    },
+    {
+        "id": "6309",
+        "province_id": "63",
+        "city": "Kab. Tabalong",
+        "province": "Kalimantan Selatan",
+        "label": "Kab. Tabalong, Kalimantan Selatan"
+    },
+    {
+        "id": "6310",
+        "province_id": "63",
+        "city": "Kab. Tanah Bumbu",
+        "province": "Kalimantan Selatan",
+        "label": "Kab. Tanah Bumbu, Kalimantan Selatan"
+    },
+    {
+        "id": "6301",
+        "province_id": "63",
+        "city": "Kab. Tanah Laut",
+        "province": "Kalimantan Selatan",
+        "label": "Kab. Tanah Laut, Kalimantan Selatan"
+    },
+    {
+        "id": "6305",
+        "province_id": "63",
+        "city": "Kab. Tapin",
+        "province": "Kalimantan Selatan",
+        "label": "Kab. Tapin, Kalimantan Selatan"
+    },
+    {
+        "id": "6372",
+        "province_id": "63",
+        "city": "Kota Banjar Baru",
+        "province": "Kalimantan Selatan",
+        "label": "Kota Banjar Baru, Kalimantan Selatan"
+    },
+    {
+        "id": "6371",
+        "province_id": "63",
+        "city": "Kota Banjarmasin",
+        "province": "Kalimantan Selatan",
+        "label": "Kota Banjarmasin, Kalimantan Selatan"
+    },
+    {
+        "id": "6204",
+        "province_id": "62",
+        "city": "Kab. Barito Selatan",
+        "province": "Kalimantan Tengah",
+        "label": "Kab. Barito Selatan, Kalimantan Tengah"
+    },
+    {
+        "id": "6212",
+        "province_id": "62",
+        "city": "Kab. Barito Timur",
+        "province": "Kalimantan Tengah",
+        "label": "Kab. Barito Timur, Kalimantan Tengah"
+    },
+    {
+        "id": "6205",
+        "province_id": "62",
+        "city": "Kab. Barito Utara",
+        "province": "Kalimantan Tengah",
+        "label": "Kab. Barito Utara, Kalimantan Tengah"
+    },
+    {
+        "id": "6211",
+        "province_id": "62",
+        "city": "Kab. Gunung Mas",
+        "province": "Kalimantan Tengah",
+        "label": "Kab. Gunung Mas, Kalimantan Tengah"
+    },
+    {
+        "id": "6203",
+        "province_id": "62",
+        "city": "Kab. Kapuas",
+        "province": "Kalimantan Tengah",
+        "label": "Kab. Kapuas, Kalimantan Tengah"
+    },
+    {
+        "id": "6209",
+        "province_id": "62",
+        "city": "Kab. Katingan",
+        "province": "Kalimantan Tengah",
+        "label": "Kab. Katingan, Kalimantan Tengah"
+    },
+    {
+        "id": "6201",
+        "province_id": "62",
+        "city": "Kab. Kotawaringin Barat",
+        "province": "Kalimantan Tengah",
+        "label": "Kab. Kotawaringin Barat, Kalimantan Tengah"
+    },
+    {
+        "id": "6202",
+        "province_id": "62",
+        "city": "Kab. Kotawaringin Timur",
+        "province": "Kalimantan Tengah",
+        "label": "Kab. Kotawaringin Timur, Kalimantan Tengah"
+    },
+    {
+        "id": "6207",
+        "province_id": "62",
+        "city": "Kab. Lamandau",
+        "province": "Kalimantan Tengah",
+        "label": "Kab. Lamandau, Kalimantan Tengah"
+    },
+    {
+        "id": "6213",
+        "province_id": "62",
+        "city": "Kab. Murung Raya",
+        "province": "Kalimantan Tengah",
+        "label": "Kab. Murung Raya, Kalimantan Tengah"
+    },
+    {
+        "id": "6210",
+        "province_id": "62",
+        "city": "Kab. Pulang Pisau",
+        "province": "Kalimantan Tengah",
+        "label": "Kab. Pulang Pisau, Kalimantan Tengah"
+    },
+    {
+        "id": "6208",
+        "province_id": "62",
+        "city": "Kab. Seruyan",
+        "province": "Kalimantan Tengah",
+        "label": "Kab. Seruyan, Kalimantan Tengah"
+    },
+    {
+        "id": "6206",
+        "province_id": "62",
+        "city": "Kab. Sukamara",
+        "province": "Kalimantan Tengah",
+        "label": "Kab. Sukamara, Kalimantan Tengah"
+    },
+    {
+        "id": "6271",
+        "province_id": "62",
+        "city": "Kota Palangka Raya",
+        "province": "Kalimantan Tengah",
+        "label": "Kota Palangka Raya, Kalimantan Tengah"
+    },
+    {
+        "id": "6405",
+        "province_id": "64",
+        "city": "Kab. Berau",
+        "province": "Kalimantan Timur",
+        "label": "Kab. Berau, Kalimantan Timur"
+    },
+    {
+        "id": "6402",
+        "province_id": "64",
+        "city": "Kab. Kutai Barat",
+        "province": "Kalimantan Timur",
+        "label": "Kab. Kutai Barat, Kalimantan Timur"
+    },
+    {
+        "id": "6403",
+        "province_id": "64",
+        "city": "Kab. Kutai Kartanegara",
+        "province": "Kalimantan Timur",
+        "label": "Kab. Kutai Kartanegara, Kalimantan Timur"
+    },
+    {
+        "id": "6404",
+        "province_id": "64",
+        "city": "Kab. Kutai Timur",
+        "province": "Kalimantan Timur",
+        "label": "Kab. Kutai Timur, Kalimantan Timur"
+    },
+    {
+        "id": "6411",
+        "province_id": "64",
+        "city": "Kab. Mahakam Hulu",
+        "province": "Kalimantan Timur",
+        "label": "Kab. Mahakam Hulu, Kalimantan Timur"
+    },
+    {
+        "id": "6401",
+        "province_id": "64",
+        "city": "Kab. Paser",
+        "province": "Kalimantan Timur",
+        "label": "Kab. Paser, Kalimantan Timur"
+    },
+    {
+        "id": "6409",
+        "province_id": "64",
+        "city": "Kab. Penajam Paser Utara",
+        "province": "Kalimantan Timur",
+        "label": "Kab. Penajam Paser Utara, Kalimantan Timur"
+    },
+    {
+        "id": "6471",
+        "province_id": "64",
+        "city": "Kota Balikpapan",
+        "province": "Kalimantan Timur",
+        "label": "Kota Balikpapan, Kalimantan Timur"
+    },
+    {
+        "id": "6474",
+        "province_id": "64",
+        "city": "Kota Bontang",
+        "province": "Kalimantan Timur",
+        "label": "Kota Bontang, Kalimantan Timur"
+    },
+    {
+        "id": "6472",
+        "province_id": "64",
+        "city": "Kota Samarinda",
+        "province": "Kalimantan Timur",
+        "label": "Kota Samarinda, Kalimantan Timur"
+    },
+    {
+        "id": "6502",
+        "province_id": "65",
+        "city": "Kab. Bulungan",
+        "province": "Kalimantan Utara",
+        "label": "Kab. Bulungan, Kalimantan Utara"
+    },
+    {
+        "id": "6501",
+        "province_id": "65",
+        "city": "Kab. Malinau",
+        "province": "Kalimantan Utara",
+        "label": "Kab. Malinau, Kalimantan Utara"
+    },
+    {
+        "id": "6504",
+        "province_id": "65",
+        "city": "Kab. Nunukan",
+        "province": "Kalimantan Utara",
+        "label": "Kab. Nunukan, Kalimantan Utara"
+    },
+    {
+        "id": "6503",
+        "province_id": "65",
+        "city": "Kab. Tana Tidung",
+        "province": "Kalimantan Utara",
+        "label": "Kab. Tana Tidung, Kalimantan Utara"
+    },
+    {
+        "id": "6571",
+        "province_id": "65",
+        "city": "Kota Tarakan",
+        "province": "Kalimantan Utara",
+        "label": "Kota Tarakan, Kalimantan Utara"
+    },
+    {
+        "id": "1901",
+        "province_id": "19",
+        "city": "Kab. Bangka",
+        "province": "Kepulauan Bangka Belitung",
+        "label": "Kab. Bangka, Kepulauan Bangka Belitung"
+    },
+    {
+        "id": "1903",
+        "province_id": "19",
+        "city": "Kab. Bangka Barat",
+        "province": "Kepulauan Bangka Belitung",
+        "label": "Kab. Bangka Barat, Kepulauan Bangka Belitung"
+    },
+    {
+        "id": "1905",
+        "province_id": "19",
+        "city": "Kab. Bangka Selatan",
+        "province": "Kepulauan Bangka Belitung",
+        "label": "Kab. Bangka Selatan, Kepulauan Bangka Belitung"
+    },
+    {
+        "id": "1904",
+        "province_id": "19",
+        "city": "Kab. Bangka Tengah",
+        "province": "Kepulauan Bangka Belitung",
+        "label": "Kab. Bangka Tengah, Kepulauan Bangka Belitung"
+    },
+    {
+        "id": "1902",
+        "province_id": "19",
+        "city": "Kab. Belitung",
+        "province": "Kepulauan Bangka Belitung",
+        "label": "Kab. Belitung, Kepulauan Bangka Belitung"
+    },
+    {
+        "id": "1906",
+        "province_id": "19",
+        "city": "Kab. Belitung Timur",
+        "province": "Kepulauan Bangka Belitung",
+        "label": "Kab. Belitung Timur, Kepulauan Bangka Belitung"
+    },
+    {
+        "id": "1971",
+        "province_id": "19",
+        "city": "Kota Pangkal Pinang",
+        "province": "Kepulauan Bangka Belitung",
+        "label": "Kota Pangkal Pinang, Kepulauan Bangka Belitung"
+    },
+    {
+        "id": "2102",
+        "province_id": "21",
+        "city": "Kab. Bintan",
+        "province": "Kepulauan Riau",
+        "label": "Kab. Bintan, Kepulauan Riau"
+    },
+    {
+        "id": "2101",
+        "province_id": "21",
+        "city": "Kab. Karimun",
+        "province": "Kepulauan Riau",
+        "label": "Kab. Karimun, Kepulauan Riau"
+    },
+    {
+        "id": "2105",
+        "province_id": "21",
+        "city": "Kab. Kepulauan Anambas",
+        "province": "Kepulauan Riau",
+        "label": "Kab. Kepulauan Anambas, Kepulauan Riau"
+    },
+    {
+        "id": "2104",
+        "province_id": "21",
+        "city": "Kab. Lingga",
+        "province": "Kepulauan Riau",
+        "label": "Kab. Lingga, Kepulauan Riau"
+    },
+    {
+        "id": "2103",
+        "province_id": "21",
+        "city": "Kab. Natuna",
+        "province": "Kepulauan Riau",
+        "label": "Kab. Natuna, Kepulauan Riau"
+    },
+    {
+        "id": "2171",
+        "province_id": "21",
+        "city": "Kota B A T A M",
+        "province": "Kepulauan Riau",
+        "label": "Kota B A T A M, Kepulauan Riau"
+    },
+    {
+        "id": "2172",
+        "province_id": "21",
+        "city": "Kota Tanjung Pinang",
+        "province": "Kepulauan Riau",
+        "label": "Kota Tanjung Pinang, Kepulauan Riau"
+    },
+    {
+        "id": "1801",
+        "province_id": "18",
+        "city": "Kab. Lampung Barat",
+        "province": "Lampung",
+        "label": "Kab. Lampung Barat, Lampung"
+    },
+    {
+        "id": "1803",
+        "province_id": "18",
+        "city": "Kab. Lampung Selatan",
+        "province": "Lampung",
+        "label": "Kab. Lampung Selatan, Lampung"
+    },
+    {
+        "id": "1805",
+        "province_id": "18",
+        "city": "Kab. Lampung Tengah",
+        "province": "Lampung",
+        "label": "Kab. Lampung Tengah, Lampung"
+    },
+    {
+        "id": "1804",
+        "province_id": "18",
+        "city": "Kab. Lampung Timur",
+        "province": "Lampung",
+        "label": "Kab. Lampung Timur, Lampung"
+    },
+    {
+        "id": "1806",
+        "province_id": "18",
+        "city": "Kab. Lampung Utara",
+        "province": "Lampung",
+        "label": "Kab. Lampung Utara, Lampung"
+    },
+    {
+        "id": "1811",
+        "province_id": "18",
+        "city": "Kab. Mesuji",
+        "province": "Lampung",
+        "label": "Kab. Mesuji, Lampung"
+    },
+    {
+        "id": "1809",
+        "province_id": "18",
+        "city": "Kab. Pesawaran",
+        "province": "Lampung",
+        "label": "Kab. Pesawaran, Lampung"
+    },
+    {
+        "id": "1813",
+        "province_id": "18",
+        "city": "Kab. Pesisir Barat",
+        "province": "Lampung",
+        "label": "Kab. Pesisir Barat, Lampung"
+    },
+    {
+        "id": "1810",
+        "province_id": "18",
+        "city": "Kab. Pringsewu",
+        "province": "Lampung",
+        "label": "Kab. Pringsewu, Lampung"
+    },
+    {
+        "id": "1802",
+        "province_id": "18",
+        "city": "Kab. Tanggamus",
+        "province": "Lampung",
+        "label": "Kab. Tanggamus, Lampung"
+    },
+    {
+        "id": "1812",
+        "province_id": "18",
+        "city": "Kab. Tulang Bawang Barat",
+        "province": "Lampung",
+        "label": "Kab. Tulang Bawang Barat, Lampung"
+    },
+    {
+        "id": "1808",
+        "province_id": "18",
+        "city": "Kab. Tulangbawang",
+        "province": "Lampung",
+        "label": "Kab. Tulangbawang, Lampung"
+    },
+    {
+        "id": "1807",
+        "province_id": "18",
+        "city": "Kab. Way Kanan",
+        "province": "Lampung",
+        "label": "Kab. Way Kanan, Lampung"
+    },
+    {
+        "id": "1871",
+        "province_id": "18",
+        "city": "Kota Bandar Lampung",
+        "province": "Lampung",
+        "label": "Kota Bandar Lampung, Lampung"
+    },
+    {
+        "id": "1872",
+        "province_id": "18",
+        "city": "Kota Metro",
+        "province": "Lampung",
+        "label": "Kota Metro, Lampung"
+    },
+    {
+        "id": "8104",
+        "province_id": "81",
+        "city": "Kab. Buru",
+        "province": "Maluku",
+        "label": "Kab. Buru, Maluku"
+    },
+    {
+        "id": "8109",
+        "province_id": "81",
+        "city": "Kab. Buru Selatan",
+        "province": "Maluku",
+        "label": "Kab. Buru Selatan, Maluku"
+    },
+    {
+        "id": "8105",
+        "province_id": "81",
+        "city": "Kab. Kepulauan Aru",
+        "province": "Maluku",
+        "label": "Kab. Kepulauan Aru, Maluku"
+    },
+    {
+        "id": "8108",
+        "province_id": "81",
+        "city": "Kab. Maluku Barat Daya",
+        "province": "Maluku",
+        "label": "Kab. Maluku Barat Daya, Maluku"
+    },
+    {
+        "id": "8103",
+        "province_id": "81",
+        "city": "Kab. Maluku Tengah",
+        "province": "Maluku",
+        "label": "Kab. Maluku Tengah, Maluku"
+    },
+    {
+        "id": "8102",
+        "province_id": "81",
+        "city": "Kab. Maluku Tenggara",
+        "province": "Maluku",
+        "label": "Kab. Maluku Tenggara, Maluku"
+    },
+    {
+        "id": "8101",
+        "province_id": "81",
+        "city": "Kab. Maluku Tenggara Barat",
+        "province": "Maluku",
+        "label": "Kab. Maluku Tenggara Barat, Maluku"
+    },
+    {
+        "id": "8106",
+        "province_id": "81",
+        "city": "Kab. Seram Bagian Barat",
+        "province": "Maluku",
+        "label": "Kab. Seram Bagian Barat, Maluku"
+    },
+    {
+        "id": "8107",
+        "province_id": "81",
+        "city": "Kab. Seram Bagian Timur",
+        "province": "Maluku",
+        "label": "Kab. Seram Bagian Timur, Maluku"
+    },
+    {
+        "id": "8171",
+        "province_id": "81",
+        "city": "Kota Ambon",
+        "province": "Maluku",
+        "label": "Kota Ambon, Maluku"
+    },
+    {
+        "id": "8172",
+        "province_id": "81",
+        "city": "Kota Tual",
+        "province": "Maluku",
+        "label": "Kota Tual, Maluku"
+    },
+    {
+        "id": "8201",
+        "province_id": "82",
+        "city": "Kab. Halmahera Barat",
+        "province": "Maluku Utara",
+        "label": "Kab. Halmahera Barat, Maluku Utara"
+    },
+    {
+        "id": "8204",
+        "province_id": "82",
+        "city": "Kab. Halmahera Selatan",
+        "province": "Maluku Utara",
+        "label": "Kab. Halmahera Selatan, Maluku Utara"
+    },
+    {
+        "id": "8202",
+        "province_id": "82",
+        "city": "Kab. Halmahera Tengah",
+        "province": "Maluku Utara",
+        "label": "Kab. Halmahera Tengah, Maluku Utara"
+    },
+    {
+        "id": "8206",
+        "province_id": "82",
+        "city": "Kab. Halmahera Timur",
+        "province": "Maluku Utara",
+        "label": "Kab. Halmahera Timur, Maluku Utara"
+    },
+    {
+        "id": "8205",
+        "province_id": "82",
+        "city": "Kab. Halmahera Utara",
+        "province": "Maluku Utara",
+        "label": "Kab. Halmahera Utara, Maluku Utara"
+    },
+    {
+        "id": "8203",
+        "province_id": "82",
+        "city": "Kab. Kepulauan Sula",
+        "province": "Maluku Utara",
+        "label": "Kab. Kepulauan Sula, Maluku Utara"
+    },
+    {
+        "id": "8207",
+        "province_id": "82",
+        "city": "Kab. Pulau Morotai",
+        "province": "Maluku Utara",
+        "label": "Kab. Pulau Morotai, Maluku Utara"
+    },
+    {
+        "id": "8208",
+        "province_id": "82",
+        "city": "Kab. Pulau Taliabu",
+        "province": "Maluku Utara",
+        "label": "Kab. Pulau Taliabu, Maluku Utara"
+    },
+    {
+        "id": "8271",
+        "province_id": "82",
+        "city": "Kota Ternate",
+        "province": "Maluku Utara",
+        "label": "Kota Ternate, Maluku Utara"
+    },
+    {
+        "id": "8272",
+        "province_id": "82",
+        "city": "Kota Tidore Kepulauan",
+        "province": "Maluku Utara",
+        "label": "Kota Tidore Kepulauan, Maluku Utara"
+    },
+    {
+        "id": "5206",
+        "province_id": "52",
+        "city": "Kab. Bima",
+        "province": "Nusa Tenggara Barat",
+        "label": "Kab. Bima, Nusa Tenggara Barat"
+    },
+    {
+        "id": "5205",
+        "province_id": "52",
+        "city": "Kab. Dompu",
+        "province": "Nusa Tenggara Barat",
+        "label": "Kab. Dompu, Nusa Tenggara Barat"
+    },
+    {
+        "id": "5201",
+        "province_id": "52",
+        "city": "Kab. Lombok Barat",
+        "province": "Nusa Tenggara Barat",
+        "label": "Kab. Lombok Barat, Nusa Tenggara Barat"
+    },
+    {
+        "id": "5202",
+        "province_id": "52",
+        "city": "Kab. Lombok Tengah",
+        "province": "Nusa Tenggara Barat",
+        "label": "Kab. Lombok Tengah, Nusa Tenggara Barat"
+    },
+    {
+        "id": "5203",
+        "province_id": "52",
+        "city": "Kab. Lombok Timur",
+        "province": "Nusa Tenggara Barat",
+        "label": "Kab. Lombok Timur, Nusa Tenggara Barat"
+    },
+    {
+        "id": "5208",
+        "province_id": "52",
+        "city": "Kab. Lombok Utara",
+        "province": "Nusa Tenggara Barat",
+        "label": "Kab. Lombok Utara, Nusa Tenggara Barat"
+    },
+    {
+        "id": "5204",
+        "province_id": "52",
+        "city": "Kab. Sumbawa",
+        "province": "Nusa Tenggara Barat",
+        "label": "Kab. Sumbawa, Nusa Tenggara Barat"
+    },
+    {
+        "id": "5207",
+        "province_id": "52",
+        "city": "Kab. Sumbawa Barat",
+        "province": "Nusa Tenggara Barat",
+        "label": "Kab. Sumbawa Barat, Nusa Tenggara Barat"
+    },
+    {
+        "id": "5272",
+        "province_id": "52",
+        "city": "Kota Bima",
+        "province": "Nusa Tenggara Barat",
+        "label": "Kota Bima, Nusa Tenggara Barat"
+    },
+    {
+        "id": "5271",
+        "province_id": "52",
+        "city": "Kota Mataram",
+        "province": "Nusa Tenggara Barat",
+        "label": "Kota Mataram, Nusa Tenggara Barat"
+    },
+    {
+        "id": "5307",
+        "province_id": "53",
+        "city": "Kab. Alor",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Alor, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5306",
+        "province_id": "53",
+        "city": "Kab. Belu",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Belu, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5311",
+        "province_id": "53",
+        "city": "Kab. Ende",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Ende, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5309",
+        "province_id": "53",
+        "city": "Kab. Flores Timur",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Flores Timur, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5303",
+        "province_id": "53",
+        "city": "Kab. Kupang",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Kupang, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5308",
+        "province_id": "53",
+        "city": "Kab. Lembata",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Lembata, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5321",
+        "province_id": "53",
+        "city": "Kab. Malaka",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Malaka, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5313",
+        "province_id": "53",
+        "city": "Kab. Manggarai",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Manggarai, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5315",
+        "province_id": "53",
+        "city": "Kab. Manggarai Barat",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Manggarai Barat, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5319",
+        "province_id": "53",
+        "city": "Kab. Manggarai Timur",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Manggarai Timur, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5318",
+        "province_id": "53",
+        "city": "Kab. Nagekeo",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Nagekeo, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5312",
+        "province_id": "53",
+        "city": "Kab. Ngada",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Ngada, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5314",
+        "province_id": "53",
+        "city": "Kab. Rote Ndao",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Rote Ndao, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5320",
+        "province_id": "53",
+        "city": "Kab. Sabu Raijua",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Sabu Raijua, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5310",
+        "province_id": "53",
+        "city": "Kab. Sikka",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Sikka, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5301",
+        "province_id": "53",
+        "city": "Kab. Sumba Barat",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Sumba Barat, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5317",
+        "province_id": "53",
+        "city": "Kab. Sumba Barat Daya",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Sumba Barat Daya, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5316",
+        "province_id": "53",
+        "city": "Kab. Sumba Tengah",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Sumba Tengah, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5302",
+        "province_id": "53",
+        "city": "Kab. Sumba Timur",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Sumba Timur, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5304",
+        "province_id": "53",
+        "city": "Kab. Timor Tengah Selatan",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Timor Tengah Selatan, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5305",
+        "province_id": "53",
+        "city": "Kab. Timor Tengah Utara",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kab. Timor Tengah Utara, Nusa Tenggara Timur"
+    },
+    {
+        "id": "5371",
+        "province_id": "53",
+        "city": "Kota Kupang",
+        "province": "Nusa Tenggara Timur",
+        "label": "Kota Kupang, Nusa Tenggara Timur"
+    },
+    {
+        "id": "9415",
+        "province_id": "94",
+        "city": "Kab. Asmat",
+        "province": "Papua",
+        "label": "Kab. Asmat, Papua"
+    },
+    {
+        "id": "9409",
+        "province_id": "94",
+        "city": "Kab. Biak Numfor",
+        "province": "Papua",
+        "label": "Kab. Biak Numfor, Papua"
+    },
+    {
+        "id": "9413",
+        "province_id": "94",
+        "city": "Kab. Boven Digoel",
+        "province": "Papua",
+        "label": "Kab. Boven Digoel, Papua"
+    },
+    {
+        "id": "9436",
+        "province_id": "94",
+        "city": "Kab. Deiyai",
+        "province": "Papua",
+        "label": "Kab. Deiyai, Papua"
+    },
+    {
+        "id": "9434",
+        "province_id": "94",
+        "city": "Kab. Dogiyai",
+        "province": "Papua",
+        "label": "Kab. Dogiyai, Papua"
+    },
+    {
+        "id": "9435",
+        "province_id": "94",
+        "city": "Kab. Intan Jaya",
+        "province": "Papua",
+        "label": "Kab. Intan Jaya, Papua"
+    },
+    {
+        "id": "9403",
+        "province_id": "94",
+        "city": "Kab. Jayapura",
+        "province": "Papua",
+        "label": "Kab. Jayapura, Papua"
+    },
+    {
+        "id": "9402",
+        "province_id": "94",
+        "city": "Kab. Jayawijaya",
+        "province": "Papua",
+        "label": "Kab. Jayawijaya, Papua"
+    },
+    {
+        "id": "9420",
+        "province_id": "94",
+        "city": "Kab. Keerom",
+        "province": "Papua",
+        "label": "Kab. Keerom, Papua"
+    },
+    {
+        "id": "9408",
+        "province_id": "94",
+        "city": "Kab. Kepulauan Yapen",
+        "province": "Papua",
+        "label": "Kab. Kepulauan Yapen, Papua"
+    },
+    {
+        "id": "9430",
+        "province_id": "94",
+        "city": "Kab. Lanny Jaya",
+        "province": "Papua",
+        "label": "Kab. Lanny Jaya, Papua"
+    },
+    {
+        "id": "9428",
+        "province_id": "94",
+        "city": "Kab. Mamberamo Raya",
+        "province": "Papua",
+        "label": "Kab. Mamberamo Raya, Papua"
+    },
+    {
+        "id": "9431",
+        "province_id": "94",
+        "city": "Kab. Mamberamo Tengah",
+        "province": "Papua",
+        "label": "Kab. Mamberamo Tengah, Papua"
+    },
+    {
+        "id": "9414",
+        "province_id": "94",
+        "city": "Kab. Mappi",
+        "province": "Papua",
+        "label": "Kab. Mappi, Papua"
+    },
+    {
+        "id": "9401",
+        "province_id": "94",
+        "city": "Kab. Merauke",
+        "province": "Papua",
+        "label": "Kab. Merauke, Papua"
+    },
+    {
+        "id": "9412",
+        "province_id": "94",
+        "city": "Kab. Mimika",
+        "province": "Papua",
+        "label": "Kab. Mimika, Papua"
+    },
+    {
+        "id": "9404",
+        "province_id": "94",
+        "city": "Kab. Nabire",
+        "province": "Papua",
+        "label": "Kab. Nabire, Papua"
+    },
+    {
+        "id": "9429",
+        "province_id": "94",
+        "city": "Kab. Nduga",
+        "province": "Papua",
+        "label": "Kab. Nduga, Papua"
+    },
+    {
+        "id": "9410",
+        "province_id": "94",
+        "city": "Kab. Paniai",
+        "province": "Papua",
+        "label": "Kab. Paniai, Papua"
+    },
+    {
+        "id": "9417",
+        "province_id": "94",
+        "city": "Kab. Pegunungan Bintang",
+        "province": "Papua",
+        "label": "Kab. Pegunungan Bintang, Papua"
+    },
+    {
+        "id": "9433",
+        "province_id": "94",
+        "city": "Kab. Puncak",
+        "province": "Papua",
+        "label": "Kab. Puncak, Papua"
+    },
+    {
+        "id": "9411",
+        "province_id": "94",
+        "city": "Kab. Puncak Jaya",
+        "province": "Papua",
+        "label": "Kab. Puncak Jaya, Papua"
+    },
+    {
+        "id": "9419",
+        "province_id": "94",
+        "city": "Kab. Sarmi",
+        "province": "Papua",
+        "label": "Kab. Sarmi, Papua"
+    },
+    {
+        "id": "9427",
+        "province_id": "94",
+        "city": "Kab. Supiori",
+        "province": "Papua",
+        "label": "Kab. Supiori, Papua"
+    },
+    {
+        "id": "9418",
+        "province_id": "94",
+        "city": "Kab. Tolikara",
+        "province": "Papua",
+        "label": "Kab. Tolikara, Papua"
+    },
+    {
+        "id": "9426",
+        "province_id": "94",
+        "city": "Kab. Waropen",
+        "province": "Papua",
+        "label": "Kab. Waropen, Papua"
+    },
+    {
+        "id": "9416",
+        "province_id": "94",
+        "city": "Kab. Yahukimo",
+        "province": "Papua",
+        "label": "Kab. Yahukimo, Papua"
+    },
+    {
+        "id": "9432",
+        "province_id": "94",
+        "city": "Kab. Yalimo",
+        "province": "Papua",
+        "label": "Kab. Yalimo, Papua"
+    },
+    {
+        "id": "9471",
+        "province_id": "94",
+        "city": "Kota Jayapura",
+        "province": "Papua",
+        "label": "Kota Jayapura, Papua"
+    },
+    {
+        "id": "9101",
+        "province_id": "91",
+        "city": "Kab. Fakfak",
+        "province": "Papua Barat",
+        "label": "Kab. Fakfak, Papua Barat"
+    },
+    {
+        "id": "9102",
+        "province_id": "91",
+        "city": "Kab. Kaimana",
+        "province": "Papua Barat",
+        "label": "Kab. Kaimana, Papua Barat"
+    },
+    {
+        "id": "9105",
+        "province_id": "91",
+        "city": "Kab. Manokwari",
+        "province": "Papua Barat",
+        "label": "Kab. Manokwari, Papua Barat"
+    },
+    {
+        "id": "9111",
+        "province_id": "91",
+        "city": "Kab. Manokwari Selatan",
+        "province": "Papua Barat",
+        "label": "Kab. Manokwari Selatan, Papua Barat"
+    },
+    {
+        "id": "9110",
+        "province_id": "91",
+        "city": "Kab. Maybrat",
+        "province": "Papua Barat",
+        "label": "Kab. Maybrat, Papua Barat"
+    },
+    {
+        "id": "9112",
+        "province_id": "91",
+        "city": "Kab. Pegunungan Arfak",
+        "province": "Papua Barat",
+        "label": "Kab. Pegunungan Arfak, Papua Barat"
+    },
+    {
+        "id": "9108",
+        "province_id": "91",
+        "city": "Kab. Raja Ampat",
+        "province": "Papua Barat",
+        "label": "Kab. Raja Ampat, Papua Barat"
+    },
+    {
+        "id": "9107",
+        "province_id": "91",
+        "city": "Kab. Sorong",
+        "province": "Papua Barat",
+        "label": "Kab. Sorong, Papua Barat"
+    },
+    {
+        "id": "9106",
+        "province_id": "91",
+        "city": "Kab. Sorong Selatan",
+        "province": "Papua Barat",
+        "label": "Kab. Sorong Selatan, Papua Barat"
+    },
+    {
+        "id": "9109",
+        "province_id": "91",
+        "city": "Kab. Tambrauw",
+        "province": "Papua Barat",
+        "label": "Kab. Tambrauw, Papua Barat"
+    },
+    {
+        "id": "9104",
+        "province_id": "91",
+        "city": "Kab. Teluk Bintuni",
+        "province": "Papua Barat",
+        "label": "Kab. Teluk Bintuni, Papua Barat"
+    },
+    {
+        "id": "9103",
+        "province_id": "91",
+        "city": "Kab. Teluk Wondama",
+        "province": "Papua Barat",
+        "label": "Kab. Teluk Wondama, Papua Barat"
+    },
+    {
+        "id": "9171",
+        "province_id": "91",
+        "city": "Kota Sorong",
+        "province": "Papua Barat",
+        "label": "Kota Sorong, Papua Barat"
+    },
+    {
+        "id": "1408",
+        "province_id": "14",
+        "city": "Kab. Bengkalis",
+        "province": "Riau",
+        "label": "Kab. Bengkalis, Riau"
+    },
+    {
+        "id": "1403",
+        "province_id": "14",
+        "city": "Kab. Indragiri Hilir",
+        "province": "Riau",
+        "label": "Kab. Indragiri Hilir, Riau"
+    },
+    {
+        "id": "1402",
+        "province_id": "14",
+        "city": "Kab. Indragiri Hulu",
+        "province": "Riau",
+        "label": "Kab. Indragiri Hulu, Riau"
+    },
+    {
+        "id": "1406",
+        "province_id": "14",
+        "city": "Kab. Kampar",
+        "province": "Riau",
+        "label": "Kab. Kampar, Riau"
+    },
+    {
+        "id": "1410",
+        "province_id": "14",
+        "city": "Kab. Kepulauan Meranti",
+        "province": "Riau",
+        "label": "Kab. Kepulauan Meranti, Riau"
+    },
+    {
+        "id": "1401",
+        "province_id": "14",
+        "city": "Kab. Kuantan Singingi",
+        "province": "Riau",
+        "label": "Kab. Kuantan Singingi, Riau"
+    },
+    {
+        "id": "1404",
+        "province_id": "14",
+        "city": "Kab. Pelalawan",
+        "province": "Riau",
+        "label": "Kab. Pelalawan, Riau"
+    },
+    {
+        "id": "1409",
+        "province_id": "14",
+        "city": "Kab. Rokan Hilir",
+        "province": "Riau",
+        "label": "Kab. Rokan Hilir, Riau"
+    },
+    {
+        "id": "1407",
+        "province_id": "14",
+        "city": "Kab. Rokan Hulu",
+        "province": "Riau",
+        "label": "Kab. Rokan Hulu, Riau"
+    },
+    {
+        "id": "1405",
+        "province_id": "14",
+        "city": "Kab. S I A K",
+        "province": "Riau",
+        "label": "Kab. S I A K, Riau"
+    },
+    {
+        "id": "1473",
+        "province_id": "14",
+        "city": "Kota D U M A I",
+        "province": "Riau",
+        "label": "Kota D U M A I, Riau"
+    },
+    {
+        "id": "1471",
+        "province_id": "14",
+        "city": "Kota Pekanbaru",
+        "province": "Riau",
+        "label": "Kota Pekanbaru, Riau"
+    },
+    {
+        "id": "7601",
+        "province_id": "76",
+        "city": "Kab. Majene",
+        "province": "Sulawesi Barat",
+        "label": "Kab. Majene, Sulawesi Barat"
+    },
+    {
+        "id": "7603",
+        "province_id": "76",
+        "city": "Kab. Mamasa",
+        "province": "Sulawesi Barat",
+        "label": "Kab. Mamasa, Sulawesi Barat"
+    },
+    {
+        "id": "7604",
+        "province_id": "76",
+        "city": "Kab. Mamuju",
+        "province": "Sulawesi Barat",
+        "label": "Kab. Mamuju, Sulawesi Barat"
+    },
+    {
+        "id": "7606",
+        "province_id": "76",
+        "city": "Kab. Mamuju Tengah",
+        "province": "Sulawesi Barat",
+        "label": "Kab. Mamuju Tengah, Sulawesi Barat"
+    },
+    {
+        "id": "7605",
+        "province_id": "76",
+        "city": "Kab. Mamuju Utara",
+        "province": "Sulawesi Barat",
+        "label": "Kab. Mamuju Utara, Sulawesi Barat"
+    },
+    {
+        "id": "7602",
+        "province_id": "76",
+        "city": "Kab. Polewali Mandar",
+        "province": "Sulawesi Barat",
+        "label": "Kab. Polewali Mandar, Sulawesi Barat"
+    },
+    {
+        "id": "7303",
+        "province_id": "73",
+        "city": "Kab. Bantaeng",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Bantaeng, Sulawesi Selatan"
+    },
+    {
+        "id": "7310",
+        "province_id": "73",
+        "city": "Kab. Barru",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Barru, Sulawesi Selatan"
+    },
+    {
+        "id": "7311",
+        "province_id": "73",
+        "city": "Kab. Bone",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Bone, Sulawesi Selatan"
+    },
+    {
+        "id": "7302",
+        "province_id": "73",
+        "city": "Kab. Bulukumba",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Bulukumba, Sulawesi Selatan"
+    },
+    {
+        "id": "7316",
+        "province_id": "73",
+        "city": "Kab. Enrekang",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Enrekang, Sulawesi Selatan"
+    },
+    {
+        "id": "7306",
+        "province_id": "73",
+        "city": "Kab. Gowa",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Gowa, Sulawesi Selatan"
+    },
+    {
+        "id": "7304",
+        "province_id": "73",
+        "city": "Kab. Jeneponto",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Jeneponto, Sulawesi Selatan"
+    },
+    {
+        "id": "7301",
+        "province_id": "73",
+        "city": "Kab. Kepulauan Selayar",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Kepulauan Selayar, Sulawesi Selatan"
+    },
+    {
+        "id": "7317",
+        "province_id": "73",
+        "city": "Kab. Luwu",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Luwu, Sulawesi Selatan"
+    },
+    {
+        "id": "7325",
+        "province_id": "73",
+        "city": "Kab. Luwu Timur",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Luwu Timur, Sulawesi Selatan"
+    },
+    {
+        "id": "7322",
+        "province_id": "73",
+        "city": "Kab. Luwu Utara",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Luwu Utara, Sulawesi Selatan"
+    },
+    {
+        "id": "7308",
+        "province_id": "73",
+        "city": "Kab. Maros",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Maros, Sulawesi Selatan"
+    },
+    {
+        "id": "7309",
+        "province_id": "73",
+        "city": "Kab. Pangkajene Dan Kepulauan",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Pangkajene Dan Kepulauan, Sulawesi Selatan"
+    },
+    {
+        "id": "7315",
+        "province_id": "73",
+        "city": "Kab. Pinrang",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Pinrang, Sulawesi Selatan"
+    },
+    {
+        "id": "7314",
+        "province_id": "73",
+        "city": "Kab. Sidenreng Rappang",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Sidenreng Rappang, Sulawesi Selatan"
+    },
+    {
+        "id": "7307",
+        "province_id": "73",
+        "city": "Kab. Sinjai",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Sinjai, Sulawesi Selatan"
+    },
+    {
+        "id": "7312",
+        "province_id": "73",
+        "city": "Kab. Soppeng",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Soppeng, Sulawesi Selatan"
+    },
+    {
+        "id": "7305",
+        "province_id": "73",
+        "city": "Kab. Takalar",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Takalar, Sulawesi Selatan"
+    },
+    {
+        "id": "7318",
+        "province_id": "73",
+        "city": "Kab. Tana Toraja",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Tana Toraja, Sulawesi Selatan"
+    },
+    {
+        "id": "7326",
+        "province_id": "73",
+        "city": "Kab. Toraja Utara",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Toraja Utara, Sulawesi Selatan"
+    },
+    {
+        "id": "7313",
+        "province_id": "73",
+        "city": "Kab. Wajo",
+        "province": "Sulawesi Selatan",
+        "label": "Kab. Wajo, Sulawesi Selatan"
+    },
+    {
+        "id": "7371",
+        "province_id": "73",
+        "city": "Kota Makassar",
+        "province": "Sulawesi Selatan",
+        "label": "Kota Makassar, Sulawesi Selatan"
+    },
+    {
+        "id": "7373",
+        "province_id": "73",
+        "city": "Kota Palopo",
+        "province": "Sulawesi Selatan",
+        "label": "Kota Palopo, Sulawesi Selatan"
+    },
+    {
+        "id": "7372",
+        "province_id": "73",
+        "city": "Kota Parepare",
+        "province": "Sulawesi Selatan",
+        "label": "Kota Parepare, Sulawesi Selatan"
+    },
+    {
+        "id": "7202",
+        "province_id": "72",
+        "city": "Kab. Banggai",
+        "province": "Sulawesi Tengah",
+        "label": "Kab. Banggai, Sulawesi Tengah"
+    },
+    {
+        "id": "7201",
+        "province_id": "72",
+        "city": "Kab. Banggai Kepulauan",
+        "province": "Sulawesi Tengah",
+        "label": "Kab. Banggai Kepulauan, Sulawesi Tengah"
+    },
+    {
+        "id": "7211",
+        "province_id": "72",
+        "city": "Kab. Banggai Laut",
+        "province": "Sulawesi Tengah",
+        "label": "Kab. Banggai Laut, Sulawesi Tengah"
+    },
+    {
+        "id": "7207",
+        "province_id": "72",
+        "city": "Kab. Buol",
+        "province": "Sulawesi Tengah",
+        "label": "Kab. Buol, Sulawesi Tengah"
+    },
+    {
+        "id": "7205",
+        "province_id": "72",
+        "city": "Kab. Donggala",
+        "province": "Sulawesi Tengah",
+        "label": "Kab. Donggala, Sulawesi Tengah"
+    },
+    {
+        "id": "7203",
+        "province_id": "72",
+        "city": "Kab. Morowali",
+        "province": "Sulawesi Tengah",
+        "label": "Kab. Morowali, Sulawesi Tengah"
+    },
+    {
+        "id": "7212",
+        "province_id": "72",
+        "city": "Kab. Morowali Utara",
+        "province": "Sulawesi Tengah",
+        "label": "Kab. Morowali Utara, Sulawesi Tengah"
+    },
+    {
+        "id": "7208",
+        "province_id": "72",
+        "city": "Kab. Parigi Moutong",
+        "province": "Sulawesi Tengah",
+        "label": "Kab. Parigi Moutong, Sulawesi Tengah"
+    },
+    {
+        "id": "7204",
+        "province_id": "72",
+        "city": "Kab. Poso",
+        "province": "Sulawesi Tengah",
+        "label": "Kab. Poso, Sulawesi Tengah"
+    },
+    {
+        "id": "7210",
+        "province_id": "72",
+        "city": "Kab. Sigi",
+        "province": "Sulawesi Tengah",
+        "label": "Kab. Sigi, Sulawesi Tengah"
+    },
+    {
+        "id": "7209",
+        "province_id": "72",
+        "city": "Kab. Tojo Una-una",
+        "province": "Sulawesi Tengah",
+        "label": "Kab. Tojo Una-una, Sulawesi Tengah"
+    },
+    {
+        "id": "7206",
+        "province_id": "72",
+        "city": "Kab. Toli-toli",
+        "province": "Sulawesi Tengah",
+        "label": "Kab. Toli-toli, Sulawesi Tengah"
+    },
+    {
+        "id": "7271",
+        "province_id": "72",
+        "city": "Kota Palu",
+        "province": "Sulawesi Tengah",
+        "label": "Kota Palu, Sulawesi Tengah"
+    },
+    {
+        "id": "7406",
+        "province_id": "74",
+        "city": "Kab. Bombana",
+        "province": "Sulawesi Tenggara",
+        "label": "Kab. Bombana, Sulawesi Tenggara"
+    },
+    {
+        "id": "7401",
+        "province_id": "74",
+        "city": "Kab. Buton",
+        "province": "Sulawesi Tenggara",
+        "label": "Kab. Buton, Sulawesi Tenggara"
+    },
+    {
+        "id": "7415",
+        "province_id": "74",
+        "city": "Kab. Buton Selatan",
+        "province": "Sulawesi Tenggara",
+        "label": "Kab. Buton Selatan, Sulawesi Tenggara"
+    },
+    {
+        "id": "7414",
+        "province_id": "74",
+        "city": "Kab. Buton Tengah",
+        "province": "Sulawesi Tenggara",
+        "label": "Kab. Buton Tengah, Sulawesi Tenggara"
+    },
+    {
+        "id": "7409",
+        "province_id": "74",
+        "city": "Kab. Buton Utara",
+        "province": "Sulawesi Tenggara",
+        "label": "Kab. Buton Utara, Sulawesi Tenggara"
+    },
+    {
+        "id": "7404",
+        "province_id": "74",
+        "city": "Kab. Kolaka",
+        "province": "Sulawesi Tenggara",
+        "label": "Kab. Kolaka, Sulawesi Tenggara"
+    },
+    {
+        "id": "7411",
+        "province_id": "74",
+        "city": "Kab. Kolaka Timur",
+        "province": "Sulawesi Tenggara",
+        "label": "Kab. Kolaka Timur, Sulawesi Tenggara"
+    },
+    {
+        "id": "7408",
+        "province_id": "74",
+        "city": "Kab. Kolaka Utara",
+        "province": "Sulawesi Tenggara",
+        "label": "Kab. Kolaka Utara, Sulawesi Tenggara"
+    },
+    {
+        "id": "7403",
+        "province_id": "74",
+        "city": "Kab. Konawe",
+        "province": "Sulawesi Tenggara",
+        "label": "Kab. Konawe, Sulawesi Tenggara"
+    },
+    {
+        "id": "7412",
+        "province_id": "74",
+        "city": "Kab. Konawe Kepulauan",
+        "province": "Sulawesi Tenggara",
+        "label": "Kab. Konawe Kepulauan, Sulawesi Tenggara"
+    },
+    {
+        "id": "7405",
+        "province_id": "74",
+        "city": "Kab. Konawe Selatan",
+        "province": "Sulawesi Tenggara",
+        "label": "Kab. Konawe Selatan, Sulawesi Tenggara"
+    },
+    {
+        "id": "7410",
+        "province_id": "74",
+        "city": "Kab. Konawe Utara",
+        "province": "Sulawesi Tenggara",
+        "label": "Kab. Konawe Utara, Sulawesi Tenggara"
+    },
+    {
+        "id": "7402",
+        "province_id": "74",
+        "city": "Kab. Muna",
+        "province": "Sulawesi Tenggara",
+        "label": "Kab. Muna, Sulawesi Tenggara"
+    },
+    {
+        "id": "7413",
+        "province_id": "74",
+        "city": "Kab. Muna Barat",
+        "province": "Sulawesi Tenggara",
+        "label": "Kab. Muna Barat, Sulawesi Tenggara"
+    },
+    {
+        "id": "7407",
+        "province_id": "74",
+        "city": "Kab. Wakatobi",
+        "province": "Sulawesi Tenggara",
+        "label": "Kab. Wakatobi, Sulawesi Tenggara"
+    },
+    {
+        "id": "7472",
+        "province_id": "74",
+        "city": "Kota Baubau",
+        "province": "Sulawesi Tenggara",
+        "label": "Kota Baubau, Sulawesi Tenggara"
+    },
+    {
+        "id": "7471",
+        "province_id": "74",
+        "city": "Kota Kendari",
+        "province": "Sulawesi Tenggara",
+        "label": "Kota Kendari, Sulawesi Tenggara"
+    },
+    {
+        "id": "7101",
+        "province_id": "71",
+        "city": "Kab. Bolaang Mongondow",
+        "province": "Sulawesi Utara",
+        "label": "Kab. Bolaang Mongondow, Sulawesi Utara"
+    },
+    {
+        "id": "7110",
+        "province_id": "71",
+        "city": "Kab. Bolaang Mongondow Selatan",
+        "province": "Sulawesi Utara",
+        "label": "Kab. Bolaang Mongondow Selatan, Sulawesi Utara"
+    },
+    {
+        "id": "7111",
+        "province_id": "71",
+        "city": "Kab. Bolaang Mongondow Timur",
+        "province": "Sulawesi Utara",
+        "label": "Kab. Bolaang Mongondow Timur, Sulawesi Utara"
+    },
+    {
+        "id": "7107",
+        "province_id": "71",
+        "city": "Kab. Bolaang Mongondow Utara",
+        "province": "Sulawesi Utara",
+        "label": "Kab. Bolaang Mongondow Utara, Sulawesi Utara"
+    },
+    {
+        "id": "7103",
+        "province_id": "71",
+        "city": "Kab. Kepulauan Sangihe",
+        "province": "Sulawesi Utara",
+        "label": "Kab. Kepulauan Sangihe, Sulawesi Utara"
+    },
+    {
+        "id": "7104",
+        "province_id": "71",
+        "city": "Kab. Kepulauan Talaud",
+        "province": "Sulawesi Utara",
+        "label": "Kab. Kepulauan Talaud, Sulawesi Utara"
+    },
+    {
+        "id": "7102",
+        "province_id": "71",
+        "city": "Kab. Minahasa",
+        "province": "Sulawesi Utara",
+        "label": "Kab. Minahasa, Sulawesi Utara"
+    },
+    {
+        "id": "7105",
+        "province_id": "71",
+        "city": "Kab. Minahasa Selatan",
+        "province": "Sulawesi Utara",
+        "label": "Kab. Minahasa Selatan, Sulawesi Utara"
+    },
+    {
+        "id": "7109",
+        "province_id": "71",
+        "city": "Kab. Minahasa Tenggara",
+        "province": "Sulawesi Utara",
+        "label": "Kab. Minahasa Tenggara, Sulawesi Utara"
+    },
+    {
+        "id": "7106",
+        "province_id": "71",
+        "city": "Kab. Minahasa Utara",
+        "province": "Sulawesi Utara",
+        "label": "Kab. Minahasa Utara, Sulawesi Utara"
+    },
+    {
+        "id": "7108",
+        "province_id": "71",
+        "city": "Kab. Siau Tagulandang Biaro",
+        "province": "Sulawesi Utara",
+        "label": "Kab. Siau Tagulandang Biaro, Sulawesi Utara"
+    },
+    {
+        "id": "7172",
+        "province_id": "71",
+        "city": "Kota Bitung",
+        "province": "Sulawesi Utara",
+        "label": "Kota Bitung, Sulawesi Utara"
+    },
+    {
+        "id": "7174",
+        "province_id": "71",
+        "city": "Kota Kotamobagu",
+        "province": "Sulawesi Utara",
+        "label": "Kota Kotamobagu, Sulawesi Utara"
+    },
+    {
+        "id": "7171",
+        "province_id": "71",
+        "city": "Kota Manado",
+        "province": "Sulawesi Utara",
+        "label": "Kota Manado, Sulawesi Utara"
+    },
+    {
+        "id": "7173",
+        "province_id": "71",
+        "city": "Kota Tomohon",
+        "province": "Sulawesi Utara",
+        "label": "Kota Tomohon, Sulawesi Utara"
+    },
+    {
+        "id": "1307",
+        "province_id": "13",
+        "city": "Kab. Agam",
+        "province": "Sumatera Barat",
+        "label": "Kab. Agam, Sumatera Barat"
+    },
+    {
+        "id": "1311",
+        "province_id": "13",
+        "city": "Kab. Dharmasraya",
+        "province": "Sumatera Barat",
+        "label": "Kab. Dharmasraya, Sumatera Barat"
+    },
+    {
+        "id": "1301",
+        "province_id": "13",
+        "city": "Kab. Kepulauan Mentawai",
+        "province": "Sumatera Barat",
+        "label": "Kab. Kepulauan Mentawai, Sumatera Barat"
+    },
+    {
+        "id": "1308",
+        "province_id": "13",
+        "city": "Kab. Lima Puluh Kota",
+        "province": "Sumatera Barat",
+        "label": "Kab. Lima Puluh Kota, Sumatera Barat"
+    },
+    {
+        "id": "1306",
+        "province_id": "13",
+        "city": "Kab. Padang Pariaman",
+        "province": "Sumatera Barat",
+        "label": "Kab. Padang Pariaman, Sumatera Barat"
+    },
+    {
+        "id": "1309",
+        "province_id": "13",
+        "city": "Kab. Pasaman",
+        "province": "Sumatera Barat",
+        "label": "Kab. Pasaman, Sumatera Barat"
+    },
+    {
+        "id": "1312",
+        "province_id": "13",
+        "city": "Kab. Pasaman Barat",
+        "province": "Sumatera Barat",
+        "label": "Kab. Pasaman Barat, Sumatera Barat"
+    },
+    {
+        "id": "1302",
+        "province_id": "13",
+        "city": "Kab. Pesisir Selatan",
+        "province": "Sumatera Barat",
+        "label": "Kab. Pesisir Selatan, Sumatera Barat"
+    },
+    {
+        "id": "1304",
+        "province_id": "13",
+        "city": "Kab. Sijunjung",
+        "province": "Sumatera Barat",
+        "label": "Kab. Sijunjung, Sumatera Barat"
+    },
+    {
+        "id": "1303",
+        "province_id": "13",
+        "city": "Kab. Solok",
+        "province": "Sumatera Barat",
+        "label": "Kab. Solok, Sumatera Barat"
+    },
+    {
+        "id": "1310",
+        "province_id": "13",
+        "city": "Kab. Solok Selatan",
+        "province": "Sumatera Barat",
+        "label": "Kab. Solok Selatan, Sumatera Barat"
+    },
+    {
+        "id": "1305",
+        "province_id": "13",
+        "city": "Kab. Tanah Datar",
+        "province": "Sumatera Barat",
+        "label": "Kab. Tanah Datar, Sumatera Barat"
+    },
+    {
+        "id": "1375",
+        "province_id": "13",
+        "city": "Kota Bukittinggi",
+        "province": "Sumatera Barat",
+        "label": "Kota Bukittinggi, Sumatera Barat"
+    },
+    {
+        "id": "1371",
+        "province_id": "13",
+        "city": "Kota Padang",
+        "province": "Sumatera Barat",
+        "label": "Kota Padang, Sumatera Barat"
+    },
+    {
+        "id": "1374",
+        "province_id": "13",
+        "city": "Kota Padang Panjang",
+        "province": "Sumatera Barat",
+        "label": "Kota Padang Panjang, Sumatera Barat"
+    },
+    {
+        "id": "1377",
+        "province_id": "13",
+        "city": "Kota Pariaman",
+        "province": "Sumatera Barat",
+        "label": "Kota Pariaman, Sumatera Barat"
+    },
+    {
+        "id": "1376",
+        "province_id": "13",
+        "city": "Kota Payakumbuh",
+        "province": "Sumatera Barat",
+        "label": "Kota Payakumbuh, Sumatera Barat"
+    },
+    {
+        "id": "1373",
+        "province_id": "13",
+        "city": "Kota Sawah Lunto",
+        "province": "Sumatera Barat",
+        "label": "Kota Sawah Lunto, Sumatera Barat"
+    },
+    {
+        "id": "1372",
+        "province_id": "13",
+        "city": "Kota Solok",
+        "province": "Sumatera Barat",
+        "label": "Kota Solok, Sumatera Barat"
+    },
+    {
+        "id": "1607",
+        "province_id": "16",
+        "city": "Kab. Banyu Asin",
+        "province": "Sumatera Selatan",
+        "label": "Kab. Banyu Asin, Sumatera Selatan"
+    },
+    {
+        "id": "1611",
+        "province_id": "16",
+        "city": "Kab. Empat Lawang",
+        "province": "Sumatera Selatan",
+        "label": "Kab. Empat Lawang, Sumatera Selatan"
+    },
+    {
+        "id": "1604",
+        "province_id": "16",
+        "city": "Kab. Lahat",
+        "province": "Sumatera Selatan",
+        "label": "Kab. Lahat, Sumatera Selatan"
+    },
+    {
+        "id": "1603",
+        "province_id": "16",
+        "city": "Kab. Muara Enim",
+        "province": "Sumatera Selatan",
+        "label": "Kab. Muara Enim, Sumatera Selatan"
+    },
+    {
+        "id": "1606",
+        "province_id": "16",
+        "city": "Kab. Musi Banyuasin",
+        "province": "Sumatera Selatan",
+        "label": "Kab. Musi Banyuasin, Sumatera Selatan"
+    },
+    {
+        "id": "1605",
+        "province_id": "16",
+        "city": "Kab. Musi Rawas",
+        "province": "Sumatera Selatan",
+        "label": "Kab. Musi Rawas, Sumatera Selatan"
+    },
+    {
+        "id": "1613",
+        "province_id": "16",
+        "city": "Kab. Musi Rawas Utara",
+        "province": "Sumatera Selatan",
+        "label": "Kab. Musi Rawas Utara, Sumatera Selatan"
+    },
+    {
+        "id": "1610",
+        "province_id": "16",
+        "city": "Kab. Ogan Ilir",
+        "province": "Sumatera Selatan",
+        "label": "Kab. Ogan Ilir, Sumatera Selatan"
+    },
+    {
+        "id": "1602",
+        "province_id": "16",
+        "city": "Kab. Ogan Komering Ilir",
+        "province": "Sumatera Selatan",
+        "label": "Kab. Ogan Komering Ilir, Sumatera Selatan"
+    },
+    {
+        "id": "1601",
+        "province_id": "16",
+        "city": "Kab. Ogan Komering Ulu",
+        "province": "Sumatera Selatan",
+        "label": "Kab. Ogan Komering Ulu, Sumatera Selatan"
+    },
+    {
+        "id": "1608",
+        "province_id": "16",
+        "city": "Kab. Ogan Komering Ulu Selatan",
+        "province": "Sumatera Selatan",
+        "label": "Kab. Ogan Komering Ulu Selatan, Sumatera Selatan"
+    },
+    {
+        "id": "1609",
+        "province_id": "16",
+        "city": "Kab. Ogan Komering Ulu Timur",
+        "province": "Sumatera Selatan",
+        "label": "Kab. Ogan Komering Ulu Timur, Sumatera Selatan"
+    },
+    {
+        "id": "1612",
+        "province_id": "16",
+        "city": "Kab. Penukal Abab Lematang Ilir",
+        "province": "Sumatera Selatan",
+        "label": "Kab. Penukal Abab Lematang Ilir, Sumatera Selatan"
+    },
+    {
+        "id": "1674",
+        "province_id": "16",
+        "city": "Kota Lubuklinggau",
+        "province": "Sumatera Selatan",
+        "label": "Kota Lubuklinggau, Sumatera Selatan"
+    },
+    {
+        "id": "1673",
+        "province_id": "16",
+        "city": "Kota Pagar Alam",
+        "province": "Sumatera Selatan",
+        "label": "Kota Pagar Alam, Sumatera Selatan"
+    },
+    {
+        "id": "1671",
+        "province_id": "16",
+        "city": "Kota Palembang",
+        "province": "Sumatera Selatan",
+        "label": "Kota Palembang, Sumatera Selatan"
+    },
+    {
+        "id": "1672",
+        "province_id": "16",
+        "city": "Kota Prabumulih",
+        "province": "Sumatera Selatan",
+        "label": "Kota Prabumulih, Sumatera Selatan"
+    },
+    {
+        "id": "1208",
+        "province_id": "12",
+        "city": "Kab. Asahan",
+        "province": "Sumatera Utara",
+        "label": "Kab. Asahan, Sumatera Utara"
+    },
+    {
+        "id": "1219",
+        "province_id": "12",
+        "city": "Kab. Batu Bara",
+        "province": "Sumatera Utara",
+        "label": "Kab. Batu Bara, Sumatera Utara"
+    },
+    {
+        "id": "1210",
+        "province_id": "12",
+        "city": "Kab. Dairi",
+        "province": "Sumatera Utara",
+        "label": "Kab. Dairi, Sumatera Utara"
+    },
+    {
+        "id": "1212",
+        "province_id": "12",
+        "city": "Kab. Deli Serdang",
+        "province": "Sumatera Utara",
+        "label": "Kab. Deli Serdang, Sumatera Utara"
+    },
+    {
+        "id": "1215",
+        "province_id": "12",
+        "city": "Kab. Humbang Hasundutan",
+        "province": "Sumatera Utara",
+        "label": "Kab. Humbang Hasundutan, Sumatera Utara"
+    },
+    {
+        "id": "1211",
+        "province_id": "12",
+        "city": "Kab. Karo",
+        "province": "Sumatera Utara",
+        "label": "Kab. Karo, Sumatera Utara"
+    },
+    {
+        "id": "1207",
+        "province_id": "12",
+        "city": "Kab. Labuhan Batu",
+        "province": "Sumatera Utara",
+        "label": "Kab. Labuhan Batu, Sumatera Utara"
+    },
+    {
+        "id": "1222",
+        "province_id": "12",
+        "city": "Kab. Labuhan Batu Selatan",
+        "province": "Sumatera Utara",
+        "label": "Kab. Labuhan Batu Selatan, Sumatera Utara"
+    },
+    {
+        "id": "1223",
+        "province_id": "12",
+        "city": "Kab. Labuhan Batu Utara",
+        "province": "Sumatera Utara",
+        "label": "Kab. Labuhan Batu Utara, Sumatera Utara"
+    },
+    {
+        "id": "1213",
+        "province_id": "12",
+        "city": "Kab. Langkat",
+        "province": "Sumatera Utara",
+        "label": "Kab. Langkat, Sumatera Utara"
+    },
+    {
+        "id": "1202",
+        "province_id": "12",
+        "city": "Kab. Mandailing Natal",
+        "province": "Sumatera Utara",
+        "label": "Kab. Mandailing Natal, Sumatera Utara"
+    },
+    {
+        "id": "1201",
+        "province_id": "12",
+        "city": "Kab. Nias",
+        "province": "Sumatera Utara",
+        "label": "Kab. Nias, Sumatera Utara"
+    },
+    {
+        "id": "1225",
+        "province_id": "12",
+        "city": "Kab. Nias Barat",
+        "province": "Sumatera Utara",
+        "label": "Kab. Nias Barat, Sumatera Utara"
+    },
+    {
+        "id": "1214",
+        "province_id": "12",
+        "city": "Kab. Nias Selatan",
+        "province": "Sumatera Utara",
+        "label": "Kab. Nias Selatan, Sumatera Utara"
+    },
+    {
+        "id": "1224",
+        "province_id": "12",
+        "city": "Kab. Nias Utara",
+        "province": "Sumatera Utara",
+        "label": "Kab. Nias Utara, Sumatera Utara"
+    },
+    {
+        "id": "1221",
+        "province_id": "12",
+        "city": "Kab. Padang Lawas",
+        "province": "Sumatera Utara",
+        "label": "Kab. Padang Lawas, Sumatera Utara"
+    },
+    {
+        "id": "1220",
+        "province_id": "12",
+        "city": "Kab. Padang Lawas Utara",
+        "province": "Sumatera Utara",
+        "label": "Kab. Padang Lawas Utara, Sumatera Utara"
+    },
+    {
+        "id": "1216",
+        "province_id": "12",
+        "city": "Kab. Pakpak Bharat",
+        "province": "Sumatera Utara",
+        "label": "Kab. Pakpak Bharat, Sumatera Utara"
+    },
+    {
+        "id": "1217",
+        "province_id": "12",
+        "city": "Kab. Samosir",
+        "province": "Sumatera Utara",
+        "label": "Kab. Samosir, Sumatera Utara"
+    },
+    {
+        "id": "1218",
+        "province_id": "12",
+        "city": "Kab. Serdang Bedagai",
+        "province": "Sumatera Utara",
+        "label": "Kab. Serdang Bedagai, Sumatera Utara"
+    },
+    {
+        "id": "1209",
+        "province_id": "12",
+        "city": "Kab. Simalungun",
+        "province": "Sumatera Utara",
+        "label": "Kab. Simalungun, Sumatera Utara"
+    },
+    {
+        "id": "1203",
+        "province_id": "12",
+        "city": "Kab. Tapanuli Selatan",
+        "province": "Sumatera Utara",
+        "label": "Kab. Tapanuli Selatan, Sumatera Utara"
+    },
+    {
+        "id": "1204",
+        "province_id": "12",
+        "city": "Kab. Tapanuli Tengah",
+        "province": "Sumatera Utara",
+        "label": "Kab. Tapanuli Tengah, Sumatera Utara"
+    },
+    {
+        "id": "1205",
+        "province_id": "12",
+        "city": "Kab. Tapanuli Utara",
+        "province": "Sumatera Utara",
+        "label": "Kab. Tapanuli Utara, Sumatera Utara"
+    },
+    {
+        "id": "1206",
+        "province_id": "12",
+        "city": "Kab. Toba Samosir",
+        "province": "Sumatera Utara",
+        "label": "Kab. Toba Samosir, Sumatera Utara"
+    },
+    {
+        "id": "1276",
+        "province_id": "12",
+        "city": "Kota Binjai",
+        "province": "Sumatera Utara",
+        "label": "Kota Binjai, Sumatera Utara"
+    },
+    {
+        "id": "1278",
+        "province_id": "12",
+        "city": "Kota Gunungsitoli",
+        "province": "Sumatera Utara",
+        "label": "Kota Gunungsitoli, Sumatera Utara"
+    },
+    {
+        "id": "1275",
+        "province_id": "12",
+        "city": "Kota Medan",
+        "province": "Sumatera Utara",
+        "label": "Kota Medan, Sumatera Utara"
+    },
+    {
+        "id": "1277",
+        "province_id": "12",
+        "city": "Kota Padangsidimpuan",
+        "province": "Sumatera Utara",
+        "label": "Kota Padangsidimpuan, Sumatera Utara"
+    },
+    {
+        "id": "1273",
+        "province_id": "12",
+        "city": "Kota Pematang Siantar",
+        "province": "Sumatera Utara",
+        "label": "Kota Pematang Siantar, Sumatera Utara"
+    },
+    {
+        "id": "1271",
+        "province_id": "12",
+        "city": "Kota Sibolga",
+        "province": "Sumatera Utara",
+        "label": "Kota Sibolga, Sumatera Utara"
+    },
+    {
+        "id": "1272",
+        "province_id": "12",
+        "city": "Kota Tanjung Balai",
+        "province": "Sumatera Utara",
+        "label": "Kota Tanjung Balai, Sumatera Utara"
+    },
+    {
+        "id": "1274",
+        "province_id": "12",
+        "city": "Kota Tebing Tinggi",
+        "province": "Sumatera Utara",
+        "label": "Kota Tebing Tinggi, Sumatera Utara"
+    }
+]
